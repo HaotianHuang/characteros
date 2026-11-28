@@ -12,6 +12,9 @@ mac/models/
 mac/gaze-calibration.json
 trailer/raw/
 trailer/raw_v2/
+trailer/raw_clips/
 trailer/out/
+trailer/clips_out/
 trailer/cards/
 trailer/cards_v2/
+trailer/cards_clips/

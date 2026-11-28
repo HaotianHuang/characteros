@@ -20,9 +20,19 @@ what its body could, and it acts on the computer only as far as you allow.
 
 ## Watch the 60s trailer
 
-[![Watch the CharacterOS 60-second trailer](image/trailer-poster.png)](https://github.com/HaotianHuang/characteros/releases/download/v0.1-trailer/characteros-trailer.mp4)
+[![CharacterOS 60-second launch trailer preview](media/previews/trailer_preview.gif)](https://haotianhuang.github.io/characteros/#trailer)
 
-Direct file: [media/characteros-trailer.mp4](media/characteros-trailer.mp4) (60s, 1080p @ 60 fps, built deterministically from live VM sessions via `trailer/`).
+**[▶ Play the full 60s trailer in your browser (1080p @ 60 fps with sound — no download)](https://haotianhuang.github.io/characteros/#trailer)** · [Watch all clips](https://haotianhuang.github.io/characteros/)
+
+## Cool things you can do
+
+Every clip below plays right here—click any clip to stream the full `1080p @ 60 fps` version with sound in your browser (no download):
+
+| | |
+|---|---|
+| **1. Burn to forget (zero trace)**<br>[![Burn to forget](media/previews/01_burn_to_forget.gif)](https://haotianhuang.github.io/characteros/#clip-1)<br>Click the fireplace → page flies into the fire, wiping library, margins & history. ([▶ Play HD + sound](https://haotianhuang.github.io/characteros/#clip-1)) | **2. Fox pencils margin notes**<br>[![Fox pencils margin notes](media/previews/02_margin_notes.gif)](https://haotianhuang.github.io/characteros/#clip-2)<br>Notes & paw prints live in the margin beside your prose—never overwriting your words. ([▶ Play HD + sound](https://haotianhuang.github.io/characteros/#clip-2)) |
+| **3. 1-click Undo (copy-on-write)**<br>[![1-click Undo](media/previews/03_undo_the_world.gif)](https://haotianhuang.github.io/characteros/#clip-3)<br>Every edit pops a diff card backed by btrfs clones for instant Put back & Undo on disk. ([▶ Play HD + sound](https://haotianhuang.github.io/characteros/#clip-3)) | **4. Fox's own research browser**<br>[![Fox's own research browser](media/previews/04_fox_own_browser.gif)](https://haotianhuang.github.io/characteros/#clip-4)<br>Opens a glowing browser beside you, wears goggles, reads & annotates without stealing focus. ([▶ Play HD + sound](https://haotianhuang.github.io/characteros/#clip-4)) |
+| **5. Two cursors, two keyboards**<br>[![Two cursors, two keyboards](media/previews/05_two_cursors.gif)](https://haotianhuang.github.io/characteros/#clip-5)<br>Multi-seat Wayland: you and the Fox type into separate windows at the exact same time. ([▶ Play HD + sound](https://haotianhuang.github.io/characteros/#clip-5)) | **6. Physical body (ride & yank)**<br>[![Physical body ride and yank](media/previews/06_window_physics.gif)](https://haotianhuang.github.io/characteros/#clip-6)<br>Drag gently and it rides along; yank the window out from under its paws and it huffs. ([▶ Play HD + sound](https://haotianhuang.github.io/characteros/#clip-6)) |
 
 ## Try it
 
