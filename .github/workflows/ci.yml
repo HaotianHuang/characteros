@@ -11,8 +11,9 @@ jobs:
     # The logic tests: no VM, no display, no keys, no network.
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python: ["3.9", "3.13"]
+        python: ["3.10", "3.13"]   # the oldest and newest that GitHub's runners still provide
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -12,7 +12,7 @@ Thank you for trying CharacterOS. Issues and pull requests are welcome.
 
 ## Tests
 
-The unit tests need Python 3.9 or later with `numpy` (`python3 -m pip install numpy`).
+The unit tests need Python 3.10 or later with `numpy` (`python3 -m pip install numpy`).
 
 ```bash
 python3 -m unittest discover -s tests/unit -t .     # the logic, on the Mac: no VM, no keys (~40 s)
