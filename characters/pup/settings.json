@@ -1,0 +1,18 @@
+{
+  "break_seconds": 3000,
+  "drawing_apps": [
+    "TuxPaint.TuxPaint",
+    "tuxpaint"
+  ],
+  "learning_apps": [
+    "org.kde.gcompris",
+    "gcompris-qt"
+  ],
+  "writing_apps": [
+    "org.characteros.Write",
+    "org.xfce.mousepad",
+    "mousepad"
+  ],
+  "watch_seconds": 90,
+  "attention_seconds": 1500
+}

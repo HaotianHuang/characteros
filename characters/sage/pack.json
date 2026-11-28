@@ -1,0 +1,25 @@
+{
+  "id": "sage",
+  "name": "The Owl",
+  "audience": "grownup",
+  "permissions": [
+    "windows.read",
+    "browser.tabs.read",
+    "browser.page.read",
+    "screen.see",
+    "cloud.model",
+    "memory.keep",
+    "browser.open"
+  ],
+  "body": {
+    "renderer": "sprites",
+    "pixel": true,
+    "height": 120,
+    "outline": "#30201c",
+    "voice": {
+      "pitch": 300,
+      "wave": "sine"
+    },
+    "live": "owl"
+  }
+}

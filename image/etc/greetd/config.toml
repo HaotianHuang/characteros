@@ -1,0 +1,11 @@
+# Log the one account straight in to the CharacterOS desktop.
+[terminal]
+vt = 1
+
+[default_session]
+command = "/usr/share/characteros/desktop/characteros-session"
+user = "player"
+
+[initial_session]
+command = "/usr/share/characteros/desktop/characteros-session"
+user = "player"

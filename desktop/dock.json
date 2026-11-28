@@ -1,0 +1,55 @@
+[
+  {
+    "id": "web",
+    "label": "Web",
+    "icon": "web",
+    "command": "$CHARACTEROS_REPO/desktop/open-site.sh",
+    "window": "chromium-browser"
+  },
+  {
+    "id": "draw",
+    "label": "Draw",
+    "icon": "draw",
+    "command": "tuxpaint --windowed --autosave --saveovernew --savedir \"${CHARACTEROS_PICTURES:-$HOME/Pictures}\"",
+    "window": "TuxPaint.TuxPaint",
+    "for": "kid"
+  },
+  {
+    "id": "learn",
+    "label": "Learn",
+    "icon": "learn",
+    "command": "gcompris-qt --window",
+    "window": "org.kde.gcompris",
+    "for": "kid"
+  },
+  {
+    "id": "write",
+    "label": "Write",
+    "icon": "write",
+    "command": "python3 $CHARACTEROS_REPO/desktop/write.py",
+    "window": "org.characteros.Write"
+  },
+  {
+    "id": "files",
+    "label": "Files",
+    "icon": "files",
+    "command": "thunar $HOME",
+    "window": "thunar"
+  },
+  {
+    "id": "notebook",
+    "label": "Notebook",
+    "icon": "notebook",
+    "command": "true",
+    "window": "characteros-notebook",
+    "for": "grownup"
+  },
+  {
+    "id": "terminal",
+    "label": "Terminal",
+    "icon": "terminal",
+    "command": "foot",
+    "window": "foot",
+    "for": "grownup"
+  }
+]

@@ -1,0 +1,4 @@
+The file in managed/ makes the browser safer for a child: safe search and restricted
+YouTube are forced, private windows and guest profiles are off, and the browser uses the
+system's name lookups (not its own), so the family filter and the Teacher's site blocks
+both apply. Chromium reads it at start; a child's account cannot change it.

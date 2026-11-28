@@ -1,0 +1,11 @@
+name: An idea
+description: Something the Fox could do, notice or be.
+labels: [idea]
+body:
+  - type: textarea
+    id: moment
+    attributes:
+      label: The moment
+      description: When would this happen, and what would the Fox do? Describe it as a scene, not a feature.
+    validations:
+      required: true

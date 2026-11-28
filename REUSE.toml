@@ -1,0 +1,14 @@
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Haotian Huang"
+SPDX-License-Identifier = "MIT"
+
+# Drawn with Google's Gemini image model (art/generate.py), not by hand or by code.
+[[annotations]]
+path = "characters/apple/sprites/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Haotian Huang (AI-generated with Gemini)"
+SPDX-License-Identifier = "MIT"

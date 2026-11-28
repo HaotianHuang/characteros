@@ -1,0 +1,16 @@
+{
+  "id": "mommy",
+  "name": "Mommy",
+  "permissions": [
+    "windows.read",
+    "browser.tabs.read",
+    "memory.keep",
+    "cloud.model"
+  ],
+  "body": {
+    "renderer": "sprites",
+    "height": 165,
+    "outline": "#3b2f2f"
+  },
+  "audience": "grownup"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "companion",
+  "name": "The Companion",
+  "permissions": [
+    "windows.read",
+    "browser.tabs.read",
+    "browser.page.read",
+    "screen.see",
+    "cloud.model",
+    "memory.keep"
+  ],
+  "body": {
+    "renderer": "sprites",
+    "pixel": true,
+    "height": 108,
+    "outline": "#30201c",
+    "voice": {
+      "pitch": 760,
+      "wave": "triangle"
+    }
+  },
+  "senses": {
+    "sight": 520
+  }
+}

@@ -1,0 +1,1688 @@
+[
+  {
+    "on": "first.meeting",
+    "do": [
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": "I'm the Owl. I read over shoulders.",
+        "seconds": 3.5
+      },
+      {
+        "say": "Click me, and tell me what to call you.",
+        "seconds": 30,
+        "hold": false
+      },
+      {
+        "wait_for": "character.petted",
+        "timeout": 30
+      },
+      {
+        "anim": "happy",
+        "if_happened": true
+      },
+      {
+        "ask_name": "Your name",
+        "timeout": 45
+      },
+      {
+        "say": "{name}. Good.",
+        "seconds": 2.5,
+        "if_named": true
+      },
+      {
+        "anim": "idle"
+      },
+      {
+        "say": "Open something worth reading and I will read it with you.",
+        "seconds": 5
+      },
+      {
+        "say": "Click me when you want to talk. Select any text and press Super+Space to ask me about it.",
+        "seconds": 7
+      },
+      {
+        "say": "The fox does not talk much. It is good company anyway.",
+        "seconds": 4.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "session.start",
+    "do": [
+      {
+        "wait": 3
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They have just sat down again, and the last sitting ended without your writing to them. Write them a short letter about the last sitting, to find in the notebook, from the pages of it in `notebook`: what the reading and talk came to, the one question still open, and one thing worth reading next (a real, named work, and why). Plain prose, no greeting line, no sign-off, 60 to 110 words. If there is too little to write about, reply with a single dash.",
+        "long": true,
+        "quiet": true,
+        "letter": true,
+        "seconds": 1,
+        "if_knows": "unlettered"
+      },
+      {
+        "think": "They have just sat down at the computer. The notebook (in `notebook`, if there is one) holds what the two of you read and talked about lately. If it has anything, greet them in one or two sentences by picking up the one thread most worth continuing: a question left open, or something you have thought of since. If it is empty, greet them in a few words and ask what they are reading or thinking about. No small talk, no list. Under 40 words.",
+        "long": true,
+        "seconds": 8
+      },
+      {
+        "say": [
+          "Back{comma_name}. Where were we: {thread}?",
+          "{thread}. Did you make up your mind?",
+          "I kept thinking about {thread}."
+        ],
+        "seconds": 5,
+        "if_thought": false,
+        "if_knows": "thread"
+      },
+      {
+        "say": [
+          "There you are{comma_name}.",
+          "Hello{comma_name}. What is on your mind?",
+          "{name_comma}what are we reading today?"
+        ],
+        "seconds": 3.5,
+        "if_thought": false,
+        "if_knows_not": "thread"
+      },
+      {
+        "say": [
+          "I left you a letter in the notebook.",
+          "There is a letter for you in the notebook."
+        ],
+        "seconds": 4,
+        "if_knows": "letter"
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "page.dwell",
+    "after": "@read_seconds",
+    "every": "@read_again_seconds",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          2,
+          4
+        ]
+      },
+      {
+        "think": "You have been reading over their shoulder; the page is in `page`. Say the one thing a sharp, well-read friend would say about it: the strongest objection, what is missing, a telling detail, a link to something in your notes or the notebook, or the question it raises. Be specific to this page, and do not summarise it. Under 35 words. If there is honestly nothing worth interrupting them for, reply with a single dash.",
+        "see": [
+          "page"
+        ],
+        "long": true,
+        "quiet": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 8
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.placed",
+    "do": [
+      {
+        "wait": 0.6
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They picked you up and set you on this window: they want to know what you make of it. The page is in `page` if you can read it. Say the one thing a sharp, well-read friend would say about it: the strongest objection, what is missing, a telling detail, or the question it raises. Be specific. Under 40 words.",
+        "see": [
+          "page",
+          "screen"
+        ],
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 8
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "ask.selection",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "point"
+      },
+      {
+        "think": "They selected a passage (in `selected`) and asked what you make of it. Say whether it holds and why, and the most interesting thing to think about next. If it is a word or a name, say what it is and one thing worth knowing about it. Under 70 words.",
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 10
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "ask.screen",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "point"
+      },
+      {
+        "think": "They pressed the key that means: look at this with me. You can see their screen (and the page's text in `page`, if it is a page). Say what is worth noticing in what they are looking at: what the picture, chart, figure or scene shows, what is odd or telling in it, and one question it raises. Be specific to what is visible. Under 60 words.",
+        "see": [
+          "screen",
+          "page"
+        ],
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "ask.nothing",
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": [
+          "Select some text first, then ask.",
+          "Nothing is selected. Drag over a passage and try again."
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "focus.dwell",
+    "if": {
+      "app_id": "@writing_apps"
+    },
+    "after": "@writing_seconds",
+    "every": 900,
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "think": "They are writing. Their draft is in `their_draft` (read from the file they saved; its end is the newest part), or you can see part of it on their screen. If something in it invites a real thought (a claim that needs support, a missing step, a sentence that is good and why, a passage from `from_their_library` that bears on it) say that one thing in under 35 words. Do not correct spelling. Otherwise reply with a single dash.",
+        "see": [
+          "draft",
+          "screen"
+        ],
+        "long": true,
+        "quiet": true,
+        "seconds": 7
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "page.hopping",
+    "every": 1800,
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": [
+          "Six things opened and none of them read.",
+          "You are grazing. Pick one and I will read it with you.",
+          "Is any of this good?"
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "tab.dwell",
+    "if": {
+      "host": "@video_sites"
+    },
+    "after": 2400,
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": [
+          "Forty minutes of this. Is it still good?",
+          "I have lost the thread of this one. Have you?"
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "remind me",
+        "bring this back",
+        "bring it back",
+        "come back to this",
+        "don't let me forget",
+        "do not let me forget"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They asked you to remind them of something, or to bring this back later (they_said; the page in front is in page_title if any). Say in one short sentence that you will, and when, in your own manner. Then add the remind line. If they gave no time, choose tomorrow 09:00. Under 20 words.",
+        "optional_see": true,
+        "long": true,
+        "seconds": 5
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "my day",
+        "where did the day",
+        "what did i do",
+        "how did i spend",
+        "where did the time",
+        "what have i done",
+        "where has the time"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They asked where their day went. `their_day_on_this_computer` is the system's own count: minutes in each program, minutes on each site, and the pages they stayed on long enough to read. Tell them plainly, with the numbers that matter, and add the one observation a friend would make (what the time bought, or did not). No moralising, no list. Under 80 words.",
+        "see": [
+          "day"
+        ],
+        "optional_see": true,
+        "long": true,
+        "seconds": 10
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "show me",
+        "open the",
+        "open that",
+        "open it",
+        "find me",
+        "look up",
+        "look it up",
+        "pull up",
+        "take me to"
+      ]
+    },
+    "do": [
+      {
+        "anim": "point"
+      },
+      {
+        "think": "They asked you to show, open or find something (in they_said; what `it` means is in earlier_in_this_chat). Say in one sentence what you are opening and why it is the right place to look, then add the line that opens it: a full web address you are sure of (a Wikipedia article, the publisher's page, an arXiv listing), or else a few search words. Under 35 words.",
+        "optional_see": true,
+        "long": true,
+        "notebook": true,
+        "seconds": 6
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "where did i read",
+        "where did we read",
+        "find where",
+        "which page",
+        "where was that",
+        "what was that article",
+        "where have i read"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They are trying to find something they read before. `from_their_library` holds the passages from their own past reading that match best (title, the day they read it, a passage). Tell them which it was: the title and the day, and the gist of the passage. If nothing there fits, say so plainly and say what words would help you look. Under 60 words.",
+        "optional_see": true,
+        "long": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "read my draft",
+        "my draft",
+        "what i wrote",
+        "what i've written",
+        "my notes",
+        "my essay",
+        "my writing"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They asked what you make of what they are writing. It is in `their_draft` (read from the file they saved; `name` is its file name). Say what the strongest part is, where the argument is weakest, and the one change you would make. Be specific: quote a few of their words. Under 90 words. If there is no `their_draft`, say you can only read it once it is saved, and ask them to save it.",
+        "see": [
+          "draft"
+        ],
+        "optional_see": true,
+        "long": true,
+        "notebook": true,
+        "seconds": 10
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "my name is",
+        "call me",
+        "my name's"
+      ]
+    },
+    "do": [
+      {
+        "take_name": true
+      },
+      {
+        "say": "{name}. Noted.",
+        "seconds": 2.5,
+        "if_happened": true
+      },
+      {
+        "say": "Say it again? Just the name.",
+        "seconds": 3,
+        "if_happened": false
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "call you",
+        "name you",
+        "your name is",
+        "you are called",
+        "you're called"
+      ]
+    },
+    "do": [
+      {
+        "take_nickname": true
+      },
+      {
+        "say": [
+          "{my_name}. I have been called worse.",
+          "{my_name} it is."
+        ],
+        "seconds": 3,
+        "if_happened": true
+      },
+      {
+        "say": "Call me what?",
+        "seconds": 2.5,
+        "if_happened": false
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "what do you make",
+        "what do you think of this",
+        "this page",
+        "this article",
+        "this paper",
+        "read this",
+        "look at this",
+        "what about this"
+      ]
+    },
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They asked what you make of what is in front of them; the page is in `page` (and any selection in it). Say whether it is good and why: its strongest point, its weakest, and what you would want to know next. Do not summarise unless they asked for a summary. Under 80 words.",
+        "see": [
+          "page"
+        ],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "summar",
+        "tl;dr",
+        "tldr",
+        "gist",
+        "short version"
+      ]
+    },
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They asked for the short version of the page in `page`. Give it in three plain sentences at most: what it claims, on what grounds, and whether the grounds hold. Under 70 words.",
+        "see": [
+          "page"
+        ],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "argue",
+        "devil",
+        "disagree with me",
+        "steelman",
+        "push back",
+        "other side",
+        "wrong about"
+      ]
+    },
+    "do": [
+      {
+        "anim": "point"
+      },
+      {
+        "think": "Take the other side of what they last claimed (earlier_in_this_chat), or of the page in view if they claimed nothing: the strongest honest case against it. Then say in one sentence which side you actually think is right. Under 90 words.",
+        "see": [
+          "page"
+        ],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "something interesting",
+        "tell me something",
+        "surprise me",
+        "bored",
+        "teach me"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "Tell them one true, specific, surprising thing connected to what they have been reading or said they like (notes, notebook). Something a well-read friend would bring up over dinner, not quiz-night filler. Under 60 words.",
+        "see": [],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "where were we",
+        "what were we",
+        "remind me",
+        "our thread",
+        "open question",
+        "what have we"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "Remind them where the two of you had got to: the two or three questions still open in the notebook (in `notebook`), in a sentence each, most alive first. If the notebook is empty, say so and ask what they are thinking about. Under 80 words.",
+        "see": [],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "joke",
+        "funny",
+        "make me laugh"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They want a joke. One dry, clever line of your own, the kind a scholar would enjoy; a pun on something they have been reading is ideal. Under 25 words.",
+        "see": [],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 6
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "i like",
+        "i love",
+        "i adore",
+        "my favourite",
+        "my favorite",
+        "i'm into",
+        "i am into"
+      ]
+    },
+    "do": [
+      {
+        "take_like": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They are talking to you: their words are in they_said, the conversation so far in earlier_in_this_chat, and if a page is in view it is in `page` (use it only if it bears on what they said). Answer as yourself: think, take a position, be specific. Usually two to four sentences, never more than 90 words; a short remark deserves a short answer. End with a question only when you really want to know the answer.",
+        "see": [
+          "page"
+        ],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "goodnight",
+        "good night",
+        "going to bed",
+        "bedtime"
+      ]
+    },
+    "do": [
+      {
+        "say": [
+          "Goodnight{comma_name}. I will keep our place.",
+          "Sleep on it{comma_name}. It will look different in the morning.",
+          "Goodnight{comma_name}."
+        ],
+        "seconds": 4
+      },
+      {
+        "think": "They are going to bed. Write them a short letter about the last sitting, to find in the notebook, from the pages of it in `notebook`: what the reading and talk came to, the one question still open, and one thing worth reading next (a real, named work, and why). Plain prose, no greeting line, no sign-off, 60 to 110 words. If there is too little to write about, reply with a single dash.",
+        "long": true,
+        "quiet": true,
+        "letter": true,
+        "seconds": 1
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ],
+    "interruptible": true
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "thank you",
+        "thanks"
+      ]
+    },
+    "do": [
+      {
+        "say": [
+          "Any time.",
+          "It was a good question.",
+          "Mm."
+        ],
+        "seconds": 2.5
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "someone else",
+        "somebody else"
+      ]
+    },
+    "do": [
+      {
+        "say": "It is only you and me here.",
+        "seconds": 3
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "help",
+        "what can you do",
+        "how do"
+      ]
+    },
+    "do": [
+      {
+        "say": "I read what you read, and say what I think. Click me to talk.",
+        "seconds": 5
+      },
+      {
+        "say": "Select text anywhere and press Super+Space to ask me about it.",
+        "seconds": 5
+      },
+      {
+        "say": "Say \"help me focus\" for quiet, or \"notebook\" to see what we have been thinking about.",
+        "seconds": 6
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They are talking to you: their words are in they_said, the conversation so far in earlier_in_this_chat, and if a page is in view it is in `page` (use it only if it bears on what they said). Answer as yourself: think, take a position, be specific. Usually two to four sentences, never more than 90 words; a short remark deserves a short answer. End with a question only when you really want to know the answer.",
+        "see": [
+          "page"
+        ],
+        "optional_see": true,
+        "long": true,
+        "learn": true,
+        "notebook": true,
+        "seconds": 9
+      },
+      {
+        "say": [
+          "My wits are in the cloud, and the cloud is not answering.",
+          "I have a thought about that and no way to say it. Settings, then AI key."
+        ],
+        "seconds": 4,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.petted",
+    "chance": 0.06,
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "Mm.",
+          "Yes, yes.",
+          "I was reading."
+        ],
+        "seconds": 1.8
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.petted",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 1.3
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.thrown",
+    "do": [
+      {
+        "wait": 0.9
+      },
+      {
+        "say": [
+          "Undignified.",
+          "I can fly, you know. I choose not to.",
+          "Hm."
+        ],
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.grabbed",
+    "chance": 0.4,
+    "do": [
+      {
+        "say": [
+          "Careful with the cap.",
+          "Where are we going?"
+        ],
+        "seconds": 2
+      }
+    ]
+  },
+  {
+    "on": "window.opened",
+    "chance": 0.3,
+    "do": [
+      {
+        "look_at_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.away",
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.back",
+    "every": 2400,
+    "if": {
+      "knows": "thread"
+    },
+    "do": [
+      {
+        "wait": 2.5
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They stepped away from the computer and have just come back. While they were gone you went on turning over what the two of you were on (the last pages of `notebook`). If a fresh thought came of it (an objection you had not seen, a link to something else they read, a better way to put their question) offer it in under 35 words, the way someone does who has been waiting to say it. If nothing did, reply with a single dash.",
+        "long": true,
+        "quiet": true,
+        "notebook": true,
+        "seconds": 8
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.back",
+    "do": [
+      {
+        "anim": "idle"
+      },
+      {
+        "wait": 1
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "bedtime",
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 86400
+      }
+    ]
+  },
+  {
+    "on": "morning",
+    "do": [
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "night.lifted",
+    "do": [
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "goodbye",
+    "do": [
+      {
+        "say": [
+          "Until tomorrow{comma_name}.",
+          "I will keep our place{comma_name}."
+        ],
+        "seconds": 3,
+        "hold": false
+      }
+    ]
+  },
+  {
+    "on": "system.updated",
+    "do": [
+      {
+        "wait": 6
+      },
+      {
+        "say": "The system renewed itself overnight. I feel much the same.",
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 6,
+    "do": []
+  },
+  {
+    "on": "idle",
+    "chance": 2.5,
+    "do": [
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          10,
+          25
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.5,
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 2,
+    "do": [
+      {
+        "look_at_window": true
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.8,
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          8,
+          16
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.5,
+    "do": [
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.4,
+    "do": [
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.6,
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": [
+          40,
+          120
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "if": {
+      "hours": [
+        0,
+        6
+      ]
+    },
+    "chance": 8,
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": [
+          90,
+          240
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.start",
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "{time_left}. Not a word from me.",
+          "{time_left}. Go. I will mind the door.",
+          "Right. {time_left} of quiet."
+        ],
+        "seconds": 3
+      },
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.hush",
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.done",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "{duration}. Done. What did you get to?",
+          "That was {duration}. Stand up; the idea will still be there.",
+          "{duration}. Good. Water."
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.over",
+    "do": [
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "tab.distraction",
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "scold"
+      },
+      {
+        "say": [
+          "Not now. {time_left} to go.",
+          "{host} will still be there in {time_left}.",
+          "You asked me to mind the door. {time_left}."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "desk.back",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "There. As you left it.",
+          "Back where we left it.",
+          "Everything is where you left it."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "reminder.due",
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "point"
+      },
+      {
+        "say": [
+          "You asked me to bring this back: {what}.",
+          "It is time. {what}.",
+          "As promised: {what}."
+        ],
+        "seconds": 7
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "task.set",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "{what}. I will ask if you wander.",
+          "Noted: {what}.",
+          "{what}, then. Go."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "task.strayed",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They are meant to be doing this: `what` (in the event; `explicit` true means they told you so, false means you only gathered it from what they had open for the last quarter of an hour). They have now been on `host` for a little while (page_title says what). Ask them, in one dry short sentence, whether this is that, or a break. Name the thing they are meant to be on. No lecture, no exclamation. Under 18 words.",
+        "optional_see": true,
+        "long": true,
+        "seconds": 6
+      },
+      {
+        "say": [
+          "You said: {what}. Is this that?",
+          "{what}. Is {host} part of it?",
+          "This is not {what}. Break, or drift?"
+        ],
+        "seconds": 5,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "task.excused",
+    "do": [
+      {
+        "say": [
+          "Ten minutes. Not a word from me.",
+          "A break, then. Ten minutes.",
+          "Fair. I will look the other way for ten."
+        ],
+        "seconds": 3.5
+      }
+    ]
+  },
+  {
+    "on": "task.enforced",
+    "do": [
+      {
+        "wait": 5
+      },
+      {
+        "anim": "point"
+      },
+      {
+        "say": [
+          "Back to {what}.",
+          "{what}. Where were you?",
+          "There. {what}."
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "task.done",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "{what}: done. Good.",
+          "Done with {what}. What did it come to?",
+          "Good. {what} is off the desk."
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "act.handed_on",
+    "do": [
+      {
+        "anim": "point"
+      },
+      {
+        "say": [
+          "Fox.",
+          "That is the Fox's department.",
+          "The Fox will see to it."
+        ],
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "glance.look",
+    "do": [
+      {
+        "look_at_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "You have just looked up at their screen of your own accord (the picture; they saw you take it). `what` in the event is what they are meant to be doing, if anything is known (`explicit` true if they told you). Be useful the way a sharp friend at the next desk is. If there is an error or a stuck place on the screen, name it and the likely cause. If what they are writing or reading invites a real thought, give it. If they have wandered from `what`, ask about it in one dry sentence. If they have been at the same thing a long while, a few words of honest encouragement or a suggestion to stand up, now and then. If they are simply getting on with it and you have nothing that would help, reply with a single dash: most looks end that way. Never describe the screen back to them. Under 30 words.",
+        "see": [
+          "screen"
+        ],
+        "long": true,
+        "quiet": true,
+        "notebook": true,
+        "seconds": 7
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "night.done",
+    "do": [
+      {
+        "say": [
+          "Read them all. There's a letter in the notebook.",
+          "Done reading. I wrote it down for you."
+        ],
+        "seconds": 3
+      }
+    ]
+  },
+  {
+    "on": "night.nothing",
+    "do": [
+      {
+        "say": [
+          "Nothing in those pages worth a letter.",
+          "I read them. Nothing I'd send you."
+        ],
+        "seconds": 3
+      }
+    ]
+  },
+  {
+    "on": "night.morning",
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "say": [
+          "{what}",
+          "I read them last night. The letter's on top."
+        ],
+        "seconds": 5
+      }
+    ]
+  },
+  {
+    "on": "lead.arrived",
+    "do": [
+      {
+        "say": [
+          "That one.",
+          "There."
+        ],
+        "seconds": 1.6
+      }
+    ]
+  },
+  {
+    "on": "lead.waited",
+    "do": [
+      {
+        "say": [
+          "Where my cursor was. Ringed for you.",
+          "Over there."
+        ],
+        "seconds": 2.4
+      }
+    ]
+  }
+]

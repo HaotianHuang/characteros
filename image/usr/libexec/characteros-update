@@ -1,0 +1,22 @@
+#!/bin/bash
+# Fetch a newer CharacterOS, if there is one, and put it in place for the next time the
+# computer starts. Nothing restarts under a child: a family's computer is turned off most
+# nights, and the new system (newer browser included) is simply what comes up next.
+# The old one is kept, and the boot menu can go back to it.
+#
+# Where to fetch from is one line in /etc/characteros/update-from, set when the image is
+# built (image/build-disk.sh, CHARACTEROS_UPDATE_FROM). With no such line this does nothing.
+from="$(head -1 /etc/characteros/update-from 2>/dev/null | tr -d '[:space:]')"
+[ -n "$from" ] || { echo "no place to update from is set; nothing to do"; exit 0; }
+running="$(bootc status --format=json 2>/dev/null | python3 -c '
+import json, sys
+try:
+    booted = json.load(sys.stdin).get("status", {}).get("booted") or {}
+    print(((booted.get("image") or {}).get("image") or {}).get("image", ""))
+except ValueError:
+    print("")')"
+if [ "$running" = "$from" ]; then
+  bootc upgrade          # the same place as before: is there something newer there?
+else
+  bootc switch "$from"   # first time (the disk was made from a local build): follow that place from now on
+fi

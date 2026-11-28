@@ -1,0 +1,10 @@
+{
+  "brain_model": "claude-opus-5-5",
+  "idle_seconds": [6, 14],
+  "read_seconds": 75,
+  "read_again_seconds": 420,
+  "remark_cooldown_seconds": 240,
+  "writing_seconds": 240,
+  "writing_apps": ["org.xfce.mousepad", "mousepad"],
+  "ai_lines_a_day": 150
+}

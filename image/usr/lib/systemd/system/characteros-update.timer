@@ -1,0 +1,11 @@
+[Unit]
+Description=Look for a newer CharacterOS once a day
+
+[Timer]
+OnBootSec=20min
+OnUnitActiveSec=1d
+RandomizedDelaySec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

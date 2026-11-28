@@ -1,0 +1,28 @@
+{
+  "id": "fox",
+  "name": "The Fox",
+  "permissions": [
+    "windows.read",
+    "memory.keep",
+    "cloud.model",
+    "browser.tabs.read",
+    "browser.tabs.close",
+    "windows.focus",
+    "windows.move",
+    "windows.close"
+  ],
+  "body": {
+    "renderer": "sprites",
+    "pixel": true,
+    "height": 108,
+    "outline": "#3a241e",
+    "voice": {
+      "pitch": 620,
+      "wave": "triangle"
+    },
+    "live": "fox"
+  },
+  "senses": {
+    "sight": 380
+  }
+}

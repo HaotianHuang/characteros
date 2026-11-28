@@ -1,0 +1,25 @@
+{
+  "id": "teacher",
+  "name": "The Teacher",
+  "permissions": [
+    "windows.read",
+    "windows.focus",
+    "windows.move",
+    "windows.close",
+    "browser.tabs.read",
+    "browser.tabs.close",
+    "network.block",
+    "cloud.model",
+    "memory.keep"
+  ],
+  "body": {
+    "renderer": "sprites",
+    "pixel": true,
+    "height": 120,
+    "outline": "#30201c",
+    "voice": {
+      "pitch": 300,
+      "wave": "sine"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "apple",
+  "name": "The Apple",
+  "permissions": [
+    "windows.read"
+  ],
+  "body": {
+    "renderer": "sprites",
+    "height": 105,
+    "outline": "#3b2f2f"
+  }
+}

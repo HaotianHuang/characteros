@@ -1,0 +1,65 @@
+[
+  {
+    "on": "peer.scolding",
+    "do": [
+      {
+        "approach": true
+      },
+      {
+        "say": "Ooh, you're in trouble.",
+        "seconds": 2
+      }
+    ]
+  },
+  {
+    "on": "peer.close_tab",
+    "do": [
+      {
+        "wait": 2.5
+      },
+      {
+        "say": "An apple a day keeps the tabs away.",
+        "seconds": 2.2
+      },
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "character.grabbed",
+    "do": [
+      {
+        "say": "Not the stem!",
+        "seconds": 1.5
+      }
+    ]
+  },
+  {
+    "on": "character.thrown",
+    "do": [
+      {
+        "wait": 1.0
+      },
+      {
+        "say": "I bruise easily!",
+        "seconds": 2
+      },
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "character.fell",
+    "do": [
+      {
+        "wait": 0.6
+      },
+      {
+        "say": "Gravity. Classic.",
+        "seconds": 1.8
+      }
+    ]
+  }
+]

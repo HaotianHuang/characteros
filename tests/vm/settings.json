@@ -1,0 +1,15 @@
+{
+  "timesinks": [
+    "example.com"
+  ],
+  "dwell_seconds": 6,
+  "block_minutes": 2,
+  "grace_seconds": 4,
+  "block_step_minutes": 1,
+  "remark_cooldown_seconds": 1,
+  "skip_welcome": true,
+  "learn_seconds": 99999,
+  "watch_seconds": 99999,
+  "attention_seconds": 99999,
+  "break_seconds": 99999
+}

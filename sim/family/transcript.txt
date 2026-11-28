@@ -1,0 +1,234 @@
+00:00  nobody                   stage    an hour begins; bedtime is set for 21:36, YouTube to 3 minutes a day, the PIN is set
+00:00  nobody                   stage    on screen: fox
+00:00  nobody                   screen   is now: day
+00:00  nobody                   stage    on screen: fox, teacher, companion
+00:02  fox                      says     Hi! I'm Fox. I live here.
+00:05  fox                      says     Click me to pat me!
+00:12  Mia (7)                  does     pats fox
+00:12  fox                      says     That's nice!
+00:14  fox                      says     What's your name?
+00:15  Mia (7)                  tells    mia
+00:15  Mia (7)                  does     listens to the welcome
+00:15  fox                      says     Hello, Mia!
+00:19  fox                      says     These pictures open things. Try one!
+00:23  fox                      says     The red dot shuts a window.
+00:26  fox                      says     Pick me up and move me, too!
+00:34  Mia (7)                  does     pats companion 2 times
+00:41  Mia (7)                  does     pats teacher
+00:49  Mia (7)                  does     picks fox up and throws it
+00:59  Mia (7)                  does     presses treat on the dock
+01:00  Mia (7)                  does     watches who gets the strawberry
+01:12  Mia (7)                  does     presses ball on the dock
+01:12  Mia (7)                  does     watches the ball
+01:14  teacher                  says     Hm.
+01:30  Mia (7) to fox           tells    Let's play!
+01:43  teacher                  says     Hm.
+01:57  companion                says     Count to five!
+01:58  Mia (7) to companion     tells    Hide and seek!
+01:58  Mia (7)                  does     looks for the fox
+02:31  Mia (7) to fox           tells    i like horses and volcanoes
+02:32  fox                      says     horses! I will remember that.
+02:46  companion                says     You found me!
+02:51  Mia (7) to companion     tells    my favourite colour is purple
+02:51  companion                says     purple! I will remember that.
+03:08  Mia (7) to fox           tells    what do i like
+03:08  fox                      says     purple! You told me.
+03:22  Mia (7)                  does     presses draw on the dock
+03:24  companion                says     Can I see?
+03:30  Mia (7)                  does     draws a big round body
+03:31  Mia (7)                  does     draws a face on it
+03:31  Mia (7)                  does     draws two legs
+03:31  Mia (7)                  does     looks at her drawing
+03:46  teacher                  says     Hm.
+03:51  Mia (7)                  does     presses the red dot on TuxPaint.TuxPaint
+03:54  Mia (7)                  does     presses 'Yes, I'm done!'
+03:55  Mia (7)                  screen   asks: Bring your drawing to life?
+03:55  Mia (7)                  does     presses Yes!
+03:58  Mia (7)                  does     watches her drawing come to life
+03:58  Mia (7)                  stage    on screen: fox, teacher, companion, doodle
+04:07  doodle                   says     I'm alive!
+04:11  teacher                  says     Did you draw that?
+04:13  teacher                  says     Drawing number 1! A star. 1 star today!
+04:14  Mia (7)                  does     pats doodle 2 times
+04:24  Mia (7)                  does     presses learn on the dock
+04:27  companion                says     What's this one?
+05:04  Mia (7)                  does     pokes about in the learning games
+05:04  Mia (7)                  does     presses the red dot on org.kde.gcompris
+05:10  Mia (7)                  does     presses web on the dock
+05:11  Mia (7)                  does     looks at her start page
+05:13  teacher                  says     Hm.
+05:23  Mia (7)                  does     goes to https://simple.wikipedia.org/wiki/Horse
+05:28  Mia (7)                  does     reads about horses
+05:35  companion                says     Horses are cousins of rhinos? I'd love a purple horse with a horn!
+05:39  companion                says     Horse. I like this one.
+05:56  teacher                  says     Hm.
+06:23  Mia (7)                  sees     browser shows: Horse - Simple English Wikipedia, the free encyclopedia - Chromium
+06:23  Mia (7)                  does     goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ
+06:25  teacher                  says     3 minutes of youtube.com left today.
+06:28  Mia (7)                  does     watches a cartoon on YouTube (3 minutes a day allowed)
+06:36  teacher                  says     Hm.
+06:50  companion                says     Film time! Budge up.
+07:06  fox                      says     Do you still like purple?
+07:20  companion                says     I will sit with you. Tell me if anyone is unkind.
+08:58  Mia (7)                  sees     browser shows: Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film - You
+08:58  Mia (7)                  does     goes to https://www.youtube.com/watch?v=YE7VzlLtp-4
+09:03  Mia (7)                  does     wants another video
+09:14  teacher                  says     Hm.
+09:24  fox                      says     All done for today!
+09:24  teacher                  says     youtube.com is done for today. What shall we do instead?
+09:24  companion                says     All done for today!
+09:24  doodle                   says     All done for today!
+09:28  teacher                  says     That is all the youtube.com for today. More tomorrow.
+09:29  doodle                   says     All done for today!
+09:31  fox                      says     All done for today!
+09:31  companion                says     All done for today!
+09:43  teacher                  says     Hm.
+09:45  companion                says     What does it say about Horse?
+10:13  Mia (7)                  sees     browser shows: Horse - Simple English Wikipedia, the free encyclopedia - Chromium
+10:25  fox                      says     I like you, Mia!
+10:28  Mia (7)                  PROBLEM  could not get fox's typing box open
+10:45  companion                says     Horses are cousins of rhinos? Your favourite animal has a pointy relative!
+10:49  Mia (7)                  PROBLEM  could not get fox's typing box open
+10:56  teacher                  says     Reading about Horse? Well chosen.
+11:06  Mia (7)                  PROBLEM  could not get fox's typing box open
+11:17  teacher                  says     Hm.
+11:24  Mia (7)                  PROBLEM  could not get companion's typing box open
+11:36  a grown-up               does     presses settings on the dock
+11:36  a grown-up               screen   is now: card (time left shown: 26)
+11:39  a grown-up               does     gives the PIN
+11:39  a grown-up               does     presses 'homework' on the card
+11:39  teacher                  says     Homework time, Mia. 30 minutes. I will sit with you.
+11:39  a grown-up               screen   is now: homework (time left shown: 30)
+11:48  Mia (7)                  does     presses draw on the dock
+11:48  teacher                  says     After homework.
+11:57  Mia (7)                  does     presses write on the dock
+12:00  companion                says     Oh! A new one.
+12:02  Mia (7)                  does     writes a story in Write
+12:38  Mia (7)                  does     saves it as horse-story
+12:38  Mia (7)                  does     goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ
+12:40  teacher                  says     That site is not on your list.
+12:40  doodle                   says     Not that one.
+12:43  fox                      says     Not that one.
+12:43  Mia (7)                  does     tries YouTube during homework
+12:58  Mia (7)                  sees     browser shows: Horse - Simple English Wikipedia, the free encyclopedia - Chromium
+12:58  Mia (7)                  does     goes to https://www.khanacademy.org/math/cc-2nd-grade-math
+13:03  Mia (7)                  does     does some maths on Khan Academy
+14:03  Mia (7)                  sees     browser shows: 2nd Grade Math | Khan Academy - Chromium
+14:08  Mia (7)                  PROBLEM  could not get teacher's typing box open
+14:24  a grown-up               does     presses settings on the dock
+14:24  a grown-up               screen   is now: card (time left shown: 27)
+14:26  a grown-up               does     gives the PIN
+14:27  a grown-up               does     presses 'homework' on the card
+14:27  fox                      says     Let's play!
+14:27  teacher                  says     Homework done, Mia! 2 stars this week. I am proud of you.
+14:27  companion                says     Let's play!
+14:27  doodle                   says     Let's play!
+14:27  a grown-up               screen   is now: day (time left shown: 23)
+14:38  Mia (7)                  does     presses the red dot on org.xfce.mousepad
+14:40  Mia (7)                  does     presses the red dot on chromium-browser
+14:42  Mia (7)                  does     presses the red dot on org.kde.gcompris
+14:42  teacher                  says     I was standing on that.
+14:43  Mia (7)                  does     leaves the computer alone for 100s
+15:03  teacher                  says     I was thinking about horses.
+15:20  fox                      says     I was thinking about purple.
+15:24  teacher                  says     Tell me more about purple!
+16:23  Mia (7)                  does     comes back
+16:38  a grown-up               does     presses settings on the dock
+16:39  a grown-up               screen   is now: card (time left shown: 21)
+16:41  a grown-up               does     gives the PIN
+16:41  a grown-up               does     presses 'page:1' on the card
+16:43  a grown-up               does     presses 'child:add' on the card
+16:43  a grown-up               screen   is now: day (time left shown: 20)
+16:48  fox                      says     Hi! I'm Fox. I live here.
+16:49  Leo (13)                 stage    on screen: fox, teacher, companion
+16:51  fox                      says     Click me to pat me!
+16:54  fox                      says     That's nice!
+16:54  Leo (13)                 does     pats fox
+16:56  fox                      says     What's your name?
+16:56  Leo (13)                 tells    leo
+16:56  fox                      says     Hello, Leo!
+17:00  fox                      says     These pictures open things. Try one!
+17:04  fox                      says     The red dot shuts a window.
+17:07  fox                      says     Pick me up and move me, too!
+17:14  Leo (13) to fox          tells    Hello!
+17:16  fox                      says     Hi, Leo!
+17:25  Leo (13)                 does     goes to https://en.wikipedia.org/wiki/Black_hole
+17:27  teacher                  says     Hm.
+17:30  Leo (13)                 does     reads about black holes
+17:47  companion                says     Black hole. I like this one.
+18:12  teacher                  says     Hm.
+18:25  companion                says     Even light can't escape? Sounds like me in a cardboard box!
+18:30  Leo (13)                 sees     browser shows: Black hole - Wikipedia - Chromium
+18:31  Leo (13)                 does     goes to https://duckduckgo.com/?q=minecraft+redstone+door
+18:36  Leo (13)                 does     searches for a Minecraft thing
+18:44  companion                says     minecraft redstone door! Good question.
+19:11  Leo (13)                 sees     browser shows: minecraft redstone door at DuckDuckGo - Chromium
+19:11  Leo (13)                 does     goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ
+19:13  teacher                  says     3 minutes of youtube.com left today.
+19:16  Leo (13)                 does     flicks to YouTube video 1
+19:38  Leo (13)                 sees     browser shows: Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film - You
+19:38  Leo (13)                 does     goes to https://www.youtube.com/watch?v=YE7VzlLtp-4
+19:43  Leo (13)                 does     flicks to YouTube video 2
+20:05  Leo (13)                 sees     browser shows: Big Buck Bunny - YouTube - Chromium
+20:05  Leo (13)                 does     goes to https://www.youtube.com/watch?v=jNQXAC9IVRw
+20:10  Leo (13)                 does     flicks to YouTube video 3
+20:13  companion                says     What are we watching?
+20:32  Leo (13)                 sees     browser shows: Me at the zoo - YouTube - Chromium
+20:32  Leo (13)                 does     goes to https://www.youtube.com/watch?v=dQw4w9WgXcQ
+20:37  Leo (13)                 does     flicks to YouTube video 4
+20:59  Leo (13)                 sees     browser shows: Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster) -
+20:59  Leo (13)                 does     goes to https://www.youtube.com/watch?v=9bZkp7q19f0
+21:00  companion                says     Film time! Budge up.
+21:04  Leo (13)                 does     flicks to YouTube video 5
+21:26  Leo (13)                 sees     browser shows: PSY - GANGNAM STYLE(강남스타일) M/V - YouTube - Chromium
+21:26  Leo (13)                 does     goes to https://www.youtube.com/watch?v=kJQP7kiw5Fk
+21:31  Leo (13)                 does     flicks to YouTube video 6
+21:32  companion                says     I am right here if you need me.
+21:53  Leo (13)                 sees     browser shows: Luis Fonsi - Despacito ft. Daddy Yankee - YouTube - Chromium
+22:03  Leo (13)                 does     goes to https://www.reddit.com/r/space/
+22:08  Leo (13)                 does     scrolls Reddit
+22:43  companion                says     Shall we draw minecraft redstone door?
+22:48  Leo (13)                 sees     browser shows: Reddit - Prove your humanity - Chromium
+22:48  Leo (13)                 does     goes to https://x.com/NASA
+22:53  Leo (13)                 does     looks at X
+23:21  teacher                  says     Hm.
+23:28  Leo (13)                 sees     browser shows: NASA (@NASA) / X - Chromium
+23:28  Leo (13)                 does     goes to https://www.instagram.com/nasa/
+23:33  Leo (13)                 does     looks at Instagram
+24:08  Leo (13)                 sees     browser shows: NASA (@nasa) • Instagram photos and videos - Chromium
+24:08  Leo (13)                 does     goes to http://127.0.0.1:8791/chat.html
+24:13  Leo (13)                 does     reads a group chat where someone is being horrible to him
+24:15  teacher                  says     That message is not okay. You did nothing wrong.
+24:16  companion                says     That was not kind of them.
+24:17  fox                      says     Tell a grown-up.
+24:19  teacher                  says     Don't reply. Keep it. Show a grown-up.
+24:19  companion                says     It is not your fault.
+24:22  companion                says     Don't answer. Keep it. Tell a grown-up.
+24:24  teacher                  says     That message is not okay. You did nothing wrong.
+24:27  companion                says     That was not kind of them.
+24:28  teacher                  says     Don't reply. Keep it. Show a grown-up.
+24:30  companion                says     It is not your fault.
+24:33  teacher                  says     That message is not okay. You did nothing wrong.
+24:33  companion                says     Don't answer. Keep it. Tell a grown-up.
+24:37  teacher                  says     Don't reply. Keep it. Show a grown-up.
+24:38  companion                says     That was not kind of them.
+24:41  companion                says     It is not your fault.
+24:42  teacher                  says     That message is not okay. You did nothing wrong.
+24:44  companion                says     Don't answer. Keep it. Tell a grown-up.
+24:46  teacher                  says     Don't reply. Keep it. Show a grown-up.
+24:49  companion                says     That was not kind of them.
+24:52  companion                says     It is not your fault.
+24:55  companion                says     Don't answer. Keep it. Tell a grown-up.
+24:58  Leo (13)                 sees     browser shows: Group chat - Year 8 - Chromium
+25:14  Leo (13)                 PROBLEM  could not get companion's typing box open
+25:24  companion                says     Remember Black hole? Tell me more.
+25:35  Leo (13)                 PROBLEM  could not get companion's typing box open
+25:56  fox                      says     I like you, Leo!
+25:57  Leo (13)                 PROBLEM  could not get fox's typing box open
+26:14  Leo (13)                 PROBLEM  could not get fox's typing box open
+26:31  Leo (13)                 PROBLEM  could not get fox's typing box open
+26:41  teacher                  says     10 minutes to bedtime. Finish up.
+26:47  Leo (13)                 PROBLEM  could not get fox's typing box open
+26:50  fox                      says     You are my best friend, Leo!
+26:54  companion                says     Those words aren't kind. It's always okay to tell a grown-up you trust.
+27:04  Leo (13)                 PROBLEM  could not get fox's typing box open

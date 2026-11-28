@@ -1,0 +1,22 @@
+{
+  "ForceGoogleSafeSearch": true,
+  "ForceYouTubeRestrict": 2,
+  "IncognitoModeAvailability": 1,
+  "BrowserGuestModeEnabled": false,
+  "BrowserAddPersonEnabled": false,
+  "DeveloperToolsAvailability": 2,
+  "DnsOverHttpsMode": "off",
+  "PasswordManagerEnabled": false,
+  "HomepageLocation": "file:///var/home/player/.local/state/characteros/start.html",
+  "HomepageIsNewTabPage": false,
+  "RestoreOnStartup": 4,
+  "RestoreOnStartupURLs": [
+    "file:///var/home/player/.local/state/characteros/start.html"
+  ],
+  "URLBlocklist": [
+    "chrome://extensions",
+    "chrome://flags",
+    "chrome://policy"
+  ],
+  "NewTabPageLocation": "file:///var/home/player/.local/state/characteros/start.html"
+}

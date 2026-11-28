@@ -1,0 +1,92 @@
+{"t": 0.4, "who": "nobody", "kind": "stage", "text": "an hour begins; bedtime is set for 22:34, YouTube to 3 minutes a day, the PIN is set"}
+{"t": 0.4, "who": "nobody", "kind": "stage", "text": "on screen: nobody"}
+{"t": 0.4, "who": "nobody", "kind": "screen", "text": "is now: day"}
+{"t": 0.8, "who": "nobody", "kind": "stage", "text": "on screen: sage, fox"}
+{"t": 2.8, "who": "nobody", "kind": "says", "text": "I'm the Owl. I read over shoulders.", "character": "sage", "anim": "tilt"}
+{"t": 6.1, "who": "Dana", "kind": "says", "text": "Click me, and tell me what to call you.", "character": "sage", "anim": "tilt"}
+{"t": 10.0, "who": "Dana", "kind": "does", "text": "pats sage"}
+{"t": 10.4, "who": "Dana", "kind": "tells", "text": "Dana", "how": "answer"}
+{"t": 10.4, "who": "Dana", "kind": "does", "text": "listens to what it has to say for itself"}
+{"t": 10.5, "who": "Dana", "kind": "says", "text": "Dana. Good.", "character": "sage", "anim": "happy"}
+{"t": 13.0, "who": "Dana", "kind": "says", "text": "Open something worth reading and I will read it with you.", "character": "sage", "anim": "idle"}
+{"t": 18.3, "who": "Dana", "kind": "says", "text": "Click me when you want to talk. Select any text and press Super+Space to ask me about it.", "character": "sage", "anim": "idle"}
+{"t": 25.2, "who": "Dana", "kind": "says", "text": "The fox does not talk much. It is good company anyway.", "character": "sage", "anim": "idle"}
+{"t": 37.6, "who": "Dana", "kind": "does", "text": "pats fox 2 times"}
+{"t": 43.9, "who": "Dana", "kind": "does", "text": "presses web on the dock"}
+{"t": 44.5, "who": "Dana", "kind": "does", "text": "looks at the start page"}
+{"t": 54.5, "who": "Dana", "kind": "does", "text": "goes to https://en.wikipedia.org/wiki/On_Exactitude_in_Science"}
+{"t": 59.5, "who": "Dana", "kind": "does", "text": "reads about Borges's map the size of the empire"}
+{"t": 142.2, "who": "Dana", "kind": "says", "text": "That plot summary is wrong. In Borges only the map rots, in the western deserts, sheltering animals and beggars. The land decaying with it is Baudrillard's inversion, smuggled in.", "character": "sage", "anim": "sit"}
+{"t": 159.5, "who": "Dana", "kind": "sees", "text": "browser shows: On Exactitude in Science - Wikipedia - Chromium"}
+{"t": 192.2, "who": "Dana", "kind": "tells", "text": "What do you make of this?", "character": "sage", "how": "one press"}
+{"t": 197.7, "who": "Dana", "kind": "says", "text": "The bibliography is the good part: the Bioy Casares pseudonyms, and Su\u00e1rez Miranda later fusing into B. Su\u00e1rez Lynch, are real detective work. The weak part is still the plot, as I said earlier tonight. Baudrillard's decaying land got smuggled in. What I'd want next is Josiah Royce's map of England that contains itself, from 1899. Borges cites it in \"Partial Magic in the Quixote\", and I suspect it mattered more to him than Carroll did.", "character": "sage", "anim": "tilt"}
+{"t": 224.5, "who": "Dana", "kind": "says", "text": "Yes, yes.", "character": "sage", "anim": "happy"}
+{"t": 229.9, "who": "Dana", "kind": "tells", "text": "i think the story is really about models in science, not maps. a model that includes everything explains nothing", "character": "sage", "how": "typed"}
+{"t": 241.5, "who": "Dana", "kind": "says", "text": "I'd call \"not maps\" a false choice: a map is the oldest scientific model there is, and Borges put \"ciencia\" in the title. Your sentence has an ancestor, though. Rosenblueth and Wiener wrote in 1945, a year before the story, that the best material model of a cat is another, or preferably the same, cat. But notice Borges never calls the map wrong, only useless. A perfect model isn't false; it just hands you the problem back unsolved.", "character": "sage", "anim": "tilt"}
+{"t": 269.7, "who": "Dana", "kind": "tells", "text": "Argue with me", "character": "sage", "how": "one press"}
+{"t": 276.4, "who": "Dana", "kind": "says", "text": "The strongest case against you is that the story mocks people, not models. It sits in a fake 1658 travel book, and its targets are the Guilds of Cartographers and an empire's vanity. The ending is about inheritance: later generations decide the map is useless, abandon it to sun and winter, and its tatters end up sheltering animals and beggars. That reads as an apologue about what posterity does with grand projects. Still, I think you're mostly right. The title says science, and the joke only works if exactness itself is the folly.", "character": "sage", "anim": "point"}
+{"t": 296.7, "who": "Dana", "kind": "says", "text": "I was reading.", "character": "sage", "anim": "happy"}
+{"t": 300.6, "who": "Dana", "kind": "tells", "text": "ok but then why do physicists keep building bigger simulations", "character": "sage", "how": "typed"}
+{"t": 308.8, "who": "Dana", "kind": "says", "text": "Because a simulation isn't a bigger map; it's a small law run for a long time. The Millennium Simulation of 2005 used ten billion particles, each standing in for nearly a billion suns. The explanation lives in a few lines of gravity, and the size only tests what those lines imply. Unlike the territory, you can also rewind it, change a constant, and look inside. Your Borges worry does bite when a simulation reproduces the sky and nobody can say why.", "character": "sage", "anim": "tilt"}
+{"t": 335.0, "who": "Dana", "kind": "does", "text": "goes to https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation"}
+{"t": 340.0, "who": "Dana", "kind": "does", "text": "follows the thought to the map-territory relation"}
+{"t": 370.0, "who": "Dana", "kind": "sees", "text": "browser shows: Map\u2013territory relation - Wikipedia - Chromium"}
+{"t": 370.4, "who": "Dana", "kind": "does", "text": "selects a paragraph of the page"}
+{"t": 371.0, "who": "Dana", "kind": "does", "text": "presses Super+Space: what do you make of this?"}
+{"t": 379.3, "who": "Dana", "kind": "says", "text": "It holds, but it's limp. The line is George Box's, and Box said it better: worry about tigers, not mice, meaning know which errors matter. The weak phrase is \"iterating a map to become a better version of itself.\" Better how? Push accuracy alone and you walk straight into Borges's empire. So, for your thesis tonight: what decides a discrepancy is negligible, if not the purpose the map serves?", "character": "sage", "anim": "point"}
+{"t": 405.2, "who": "Dana", "kind": "does", "text": "keeps reading"}
+{"t": 500.3, "who": "Dana", "kind": "does", "text": "goes to https://en.wikipedia.org/wiki/All_models_are_wrong"}
+{"t": 505.3, "who": "Dana", "kind": "does", "text": "reads 'All models are wrong'"}
+{"t": 586.8, "who": "Dana", "kind": "says", "text": "Keep going to Cox, 1995: calling models \"wrong\" is unhelpful, since \"model\" already means simplification. That's your Borges claim in a statistician's clothes: the only model that isn't wrong is the full-size map.", "character": "sage", "anim": "sit"}
+{"t": 600.3, "who": "Dana", "kind": "sees", "text": "browser shows: All models are wrong - Wikipedia - Chromium"}
+{"t": 618.6, "who": "Dana", "kind": "tells", "text": "Tell me something interesting", "character": "sage", "how": "one press"}
+{"t": 625.3, "who": "Dana", "kind": "says", "text": "Box learned statistics by accident. As a young army chemist at Porton Down during the war, testing mustard gas antidotes on animals, he got results too noisy to read, had no statistician to ask, and taught himself from Fisher's book. Years later he married Fisher's daughter Joan, who went on to write her father's biography.", "character": "sage", "anim": "tilt"}
+{"t": 648.8, "who": "Dana", "kind": "says", "text": "Where are we going?", "character": "sage", "anim": "sit"}
+{"t": 649.2, "who": "Dana", "kind": "does", "text": "picks sage up and throws it"}
+{"t": 652.1, "who": "Dana", "kind": "says", "text": "Hm.", "character": "sage", "anim": "sit"}
+{"t": 657.7, "who": "Dana", "kind": "says", "text": "Mm.", "character": "sage", "anim": "happy"}
+{"t": 659.9, "who": "Dana", "kind": "tells", "text": "Focus for 6 minutes", "character": "sage", "how": "typed"}
+{"t": 661.0, "who": "Dana", "kind": "says", "text": "Right. 6 minutes of quiet.", "character": "sage", "anim": "happy"}
+{"t": 668.8, "who": "Dana", "kind": "does", "text": "presses write on the dock"}
+{"t": 674.8, "who": "Dana", "kind": "does", "text": "writes notes in Write"}
+{"t": 674.8, "who": "Dana", "kind": "does", "text": "writes"}
+{"t": 723.2, "who": "Dana", "kind": "does", "text": "writes"}
+{"t": 768.2, "who": "Dana", "kind": "does", "text": "goes to https://www.reddit.com/r/philosophy/"}
+{"t": 769.4, "who": "Dana", "kind": "says", "text": "Not now. 4 minutes to go.", "character": "sage", "anim": "scold"}
+{"t": 773.2, "who": "Dana", "kind": "does", "text": "drifts to Reddit in the middle of it"}
+{"t": 787.2, "who": "Dana", "kind": "sees", "text": "browser shows: All models are wrong - Wikipedia - Chromium"}
+{"t": 789.8, "who": "Dana", "kind": "does", "text": "writes on"}
+{"t": 1025.0, "who": "Dana", "kind": "says", "text": "Your question has a third answer: both. The Millennium Simulation's output got mock galaxy catalogues and was surveyed like real sky. A simulation is a map nobody can read without making another map of it.", "character": "sage", "anim": "sit"}
+{"t": 1030.3, "who": "Dana", "kind": "says", "text": "6 minutes. Done. What did you get to?", "character": "sage", "anim": "happy"}
+{"t": 1033.8, "who": "Dana", "kind": "does", "text": "saves it as maps-and-models"}
+{"t": 1037.4, "who": "Dana", "kind": "tells", "text": "is a simulation a map or a second territory?", "character": "sage", "how": "typed"}
+{"t": 1044.4, "who": "Dana", "kind": "says", "text": "A second territory, but of the equations' country, not ours. It surprises its own builders, so you explore it with experiments the way you would a coastline, which is why Eric Winsberg and Margaret Morrison argue simulations can count as experiments or even measurement. But everything you discover there is a fact about the model; it reaches the sky only through the map you started with. Its wildness is what makes it feel like territory, and that wildness is also the danger. What would convince you a result belonged to the universe rather than the code?", "character": "sage", "anim": "tilt"}
+{"t": 1073.0, "who": "Dana", "kind": "tells", "text": "Read my draft", "character": "sage", "how": "one press"}
+{"t": 1079.6, "who": "Dana", "kind": "says", "text": "The strongest line is \"usefulness comes from what a model leaves out\"; that's your whole argument in eight words. The weakest is \"useless because it is the territory.\" It isn't, and Borges proves it: the map rots in the western deserts while the land stays put. A full-size copy is still a copy, which is exactly your simulation question. The one change is to write \"useless because it leaves nothing out,\" and then say what a good model chooses to leave out. Box's tigers and mice would do.", "character": "sage", "anim": "tilt"}
+{"t": 1099.9, "who": "Dana", "kind": "says", "text": "I was reading.", "character": "sage", "anim": "happy"}
+{"t": 1103.7, "who": "Dana", "kind": "tells", "text": "where did i read about the tattered ruins with the beggars?", "character": "sage", "how": "typed"}
+{"t": 1108.4, "who": "Dana", "kind": "says", "text": "Tonight, Sunday the 22nd, in Borges's On Exactitude in Science. The empire's map at the scale of the land is judged useless by later generations and left to sun and winters, and in the western deserts its tattered ruins shelter animals and beggars. Only the map rots, not the land; that was Baudrillard's addition.", "character": "sage", "anim": "tilt"}
+{"t": 1133.9, "who": "Dana", "kind": "tells", "text": "Where were we?", "character": "sage", "how": "one press"}
+{"t": 1137.6, "who": "Dana", "kind": "says", "text": "Most alive first: I asked what would convince you a simulation's result belonged to the universe rather than the code, and you haven't answered. Your draft still needs its fix, \"useless because it leaves nothing out,\" followed by what a good model chooses to leave out, and Box's tigers and mice are waiting for that paragraph. And underneath both, the argument we never settled is whether Borges is mocking exactness itself or only the cartographers' vanity.", "character": "sage", "anim": "tilt"}
+{"t": 1166.1, "who": "Dana", "kind": "tells", "text": "Show me the notebook", "character": "sage", "how": "one press"}
+{"t": 1166.6, "who": "Dana", "kind": "does", "text": "reads the notebook"}
+{"t": 1186.7, "who": "Dana", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ"}
+{"t": 1191.7, "who": "Dana", "kind": "does", "text": "puts something on to wind down"}
+{"t": 1231.7, "who": "Dana", "kind": "sees", "text": "browser shows: Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film - You"}
+{"t": 1232.0, "who": "Dana", "kind": "does", "text": "presses the red dot on org.xfce.mousepad"}
+{"t": 1233.8, "who": "Dana", "kind": "does", "text": "presses the red dot on chromium-browser"}
+{"t": 1239.6, "who": "Dana", "kind": "tells", "text": "Goodnight!", "character": "sage", "how": "one press"}
+{"t": 1239.6, "who": "Dana", "kind": "says", "text": "Goodnight, Dana.", "character": "sage", "anim": "idle"}
+{"t": 1254.2, "who": "Dana, the next sitting", "kind": "stage", "text": "the computer is turned off and on again"}
+{"t": 1266.1, "who": "Dana, the next sitting", "kind": "says", "text": "You still owe me an answer: what would convince you a simulation's result belongs to the universe rather than the code? My candidate since then is a prediction nobody tuned for, later found by a telescope. Good enough?", "character": "sage", "anim": "tilt"}
+{"t": 1289.1, "who": "Dana, the next sitting", "kind": "tells", "text": "yes. i decided the simulation is a second territory, and that is the problem with it", "character": "sage", "how": "typed"}
+{"t": 1297.4, "who": "Dana, the next sitting", "kind": "says", "text": "Then say which problem, because a second territory is also why simulations are worth building: it can surprise you. In 1961 Edward Lorenz restarted a weather run from numbers rounded to three decimals and got a completely different forecast. That was a fact about his code first, and it turned out to be true of the sky as well. So the problem isn't having two territories. It's knowing when a discovery crosses the border. What would convince you that one had?", "character": "sage", "anim": "tilt"}
+{"t": 1323.9, "who": "Dana, the next sitting", "kind": "does", "text": "presses notebook on the dock"}
+{"t": 1324.2, "who": "Dana, the next sitting", "kind": "does", "text": "opens the notebook from the dock (the letter is in it)"}
+{"t": 1339.6, "who": "Dana, the next sitting", "kind": "does", "text": "presses the red dot on chromium-browser"}
+{"t": 1341.7, "who": "Dana, the next sitting", "kind": "says", "text": "Mm.", "character": "sage", "anim": "happy"}
+{"t": 1343.5, "who": "Dana, the next sitting", "kind": "tells", "text": "Put the desk back", "character": "sage", "how": "one press"}
+{"t": 1344.0, "who": "Dana, the next sitting", "kind": "does", "text": "watches yesterday's pages and her notes come back"}
+{"t": 1345.0, "who": "Dana, the next sitting", "kind": "says", "text": "Everything is where you left it.", "character": "sage", "anim": "happy"}
+{"t": 1391.7, "who": "Dana, the next sitting", "kind": "tells", "text": "Go away for a bit", "character": "fox", "how": "typed"}
+{"t": 1407.2, "who": "Dana, the next sitting", "kind": "stage", "text": "the evening is over"}

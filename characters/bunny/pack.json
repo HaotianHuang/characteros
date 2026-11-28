@@ -1,0 +1,22 @@
+{
+  "id": "bunny",
+  "name": "The Bunny",
+  "permissions": [
+    "windows.read",
+    "memory.keep",
+    "cloud.model"
+  ],
+  "senses": {
+    "sight": 440
+  },
+  "body": {
+    "renderer": "sprites",
+    "pixel": true,
+    "height": 126,
+    "outline": "#3a241e",
+    "voice": {
+      "pitch": 840,
+      "wave": "sine"
+    }
+  }
+}

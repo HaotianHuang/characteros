@@ -1,0 +1,29 @@
+{
+  "timesinks": [
+    "youtube.com",
+    "tiktok.com",
+    "instagram.com",
+    "reddit.com",
+    "x.com",
+    "twitter.com",
+    "twitch.tv",
+    "netflix.com",
+    "facebook.com"
+  ],
+  "dwell_seconds": 1500,
+  "work_apps": [
+    "foot",
+    "code",
+    "org.gnome.TextEditor",
+    "libreoffice-writer"
+  ],
+  "browser_apps": [
+    "chromium-browser",
+    "chromium",
+    "firefox",
+    "org.mozilla.firefox"
+  ],
+  "break_seconds": 3000,
+  "praise_seconds": 7200,
+  "brain_model": "claude-opus-5-5"
+}

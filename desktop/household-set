@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Run as root (through sudo) by the desktop to change the household's settings. It is
+the only way a child's account can touch them, so it checks the grown-up's PIN itself.
+
+  household-set --file /etc/characteros/household.json --current-pin 2580 \
+                --changes '{"bedtime": "20:15"}'
+
+Until a PIN is set, anyone at the computer can change the settings: set one to lock them.
+"""
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from chard import household  # noqa: E402
+
+ALLOWED = {"audience", "bedtime", "wake", "daily_minutes", "cloud_for_kids", "notes_for_kids",
+           "sound", "read_aloud", "pin", "web", "allowed_sites", "timezone",
+           "homework_start", "homework_minutes", "homework_apps", "homework_sites", "watch_social", "site_minutes", "homework_earns"}
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--file", default=str(household.DEFAULT_PATH))
+ap.add_argument("--current-pin", default="")
+ap.add_argument("--changes", required=True)
+args = ap.parse_args()
+
+if Path(args.file).resolve() != household.DEFAULT_PATH:
+    sys.exit("this helper only changes the system's household file")
+home = household.load(args.file)
+if home.pin_hash and not home.pin_matches(args.current_pin):
+    time.sleep(2)  # no quick guessing
+    sys.exit("wrong PIN")
+changes = {k: v for k, v in json.loads(args.changes).items() if k in ALLOWED}
+if "audience" in changes and changes["audience"] not in ("kid", "grownup"):
+    sys.exit("audience must be kid or grownup")
+if changes.get("timezone"):
+    from chard import clock
+    if not clock.valid(changes["timezone"]):
+        sys.exit("no such time zone")
+    import subprocess
+    try:  # so everything else on the machine tells the same time; the desktop does regardless
+        subprocess.run(["timedatectl", "set-timezone", changes["timezone"]], capture_output=True, timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        pass
+household.save(args.file, **changes)

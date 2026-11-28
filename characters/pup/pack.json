@@ -1,0 +1,22 @@
+{
+  "id": "pup",
+  "name": "The Pup",
+  "permissions": [
+    "windows.read",
+    "memory.keep",
+    "cloud.model"
+  ],
+  "senses": {
+    "sight": 460
+  },
+  "body": {
+    "renderer": "sprites",
+    "pixel": true,
+    "height": 108,
+    "outline": "#3a241e",
+    "voice": {
+      "pitch": 480,
+      "wave": "triangle"
+    }
+  }
+}

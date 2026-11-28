@@ -1,0 +1,5 @@
+# The desktop account may run exactly two things as root. First, the helper that blocks a
+# site for a limited time; it checks its own arguments and the user's limit.
+player ALL=(root) NOPASSWD: /usr/bin/python3 /usr/share/characteros/chard/blockhelper.py *
+# ...and the helper that changes the household's settings, which checks the grown-up's PIN.
+player ALL=(root) NOPASSWD: /usr/share/characteros/desktop/household-set *

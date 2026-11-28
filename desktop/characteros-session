@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# The login session: what a display manager (or `exec` from a text console) runs.
+here="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+export CHARACTEROS_REPO="$(dirname "$here")"
+export XDG_CURRENT_DESKTOP=CharacterOS MOZ_ENABLE_WAYLAND=1
+# The Fox's own pointer (desktop/foxcursor.py), written once, where the compositor looks for cursors.
+icons="${XDG_DATA_HOME:-$HOME/.local/share}/icons"
+python3 "$here/foxcursor.py" "$icons" >/dev/null 2>&1
+export XCURSOR_PATH="$icons:$HOME/.icons:/usr/share/icons:/usr/share/pixmaps"
+exec sway -c "$here/session.config"

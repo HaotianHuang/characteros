@@ -1,0 +1,45 @@
+{
+  "timesinks": [
+    "youtube.com",
+    "tiktok.com",
+    "instagram.com",
+    "reddit.com",
+    "x.com",
+    "twitter.com",
+    "twitch.tv",
+    "netflix.com",
+    "facebook.com"
+  ],
+  "dwell_seconds": 1200,
+  "block_minutes": 30,
+  "work_apps": [
+    "foot",
+    "code",
+    "org.gnome.TextEditor",
+    "libreoffice-writer"
+  ],
+  "browser_apps": [
+    "chromium-browser",
+    "chromium",
+    "firefox",
+    "org.mozilla.firefox"
+  ],
+  "brain_model": "claude-opus-5-5",
+  "grace_seconds": 300,
+  "block_step_minutes": 15,
+  "praise_seconds": 7200,
+  "drawing_apps": [
+    "TuxPaint.TuxPaint",
+    "tuxpaint"
+  ],
+  "learning_apps": [
+    "org.kde.gcompris",
+    "gcompris-qt"
+  ],
+  "writing_apps": [
+    "org.characteros.Write",
+    "org.xfce.mousepad",
+    "mousepad"
+  ],
+  "learn_seconds": 300
+}

@@ -1,0 +1,47 @@
+# CharacterOS as a bootable image (bootc). Build from the repository root:
+#
+#   podman build -f image/Containerfile -t characteros .
+#
+# The same package list provisions the development VM (vm/provision.sh).
+FROM quay.io/fedora/fedora-bootc:45
+
+COPY vm/packages.txt /tmp/packages.txt
+RUN dnf install -y $(grep -v '^#' /tmp/packages.txt) greetd && dnf clean all && rm /tmp/packages.txt
+# The characters' optional AI brain. Without credentials it simply stays off.
+RUN python3 -m pip install --no-cache-dir --prefix=/usr anthropic
+
+# The system itself: read-only and root-owned, so no character or child can rewrite the
+# code that checks permissions or the helper that edits the hosts file.
+COPY chard /usr/share/characteros/chard
+COPY shell /usr/share/characteros/shell
+COPY characters /usr/share/characteros/characters
+COPY desktop /usr/share/characteros/desktop
+COPY extension /usr/share/characteros/extension
+COPY tests/__init__.py /usr/share/characteros/tests/__init__.py
+COPY tests/unit/__init__.py tests/unit/test_chard.py /usr/share/characteros/tests/unit/
+COPY tests/unit/fixtures /usr/share/characteros/tests/unit/fixtures
+COPY README.md /usr/share/characteros/README.md
+RUN chmod -R go-w /usr/share/characteros && \
+    install -Dm644 /usr/share/characteros/desktop/characteros.desktop \
+        /usr/share/wayland-sessions/characteros.desktop
+
+# Who the computer is for and how long a block may last: a grown-up's to change (root).
+COPY image/etc/ /etc/
+
+# One ordinary account that logs straight in to the desktop: nothing to type at boot.
+# Declared the way an image-based system wants it, so it is created on first boot.
+COPY image/usr/ /usr/
+RUN systemctl enable greetd.service && systemctl set-default graphical.target
+
+# Updates: fetched once a day and used from the next start (image/usr/libexec/characteros-update).
+# The stock updater, which restarts the machine by itself, is switched off: not under a child.
+ARG UPDATE_FROM=""
+RUN chmod 755 /usr/libexec/characteros-update && systemctl enable characteros-update.timer && \
+    systemctl mask bootc-fetch-apply-updates.timer && \
+    if [ -n "$UPDATE_FROM" ]; then echo "$UPDATE_FROM" > /etc/characteros/update-from; fi
+
+# Which build this is, so a running system can say (and an update can be seen to have happened).
+ARG VERSION=dev
+RUN echo "$VERSION" > /usr/share/characteros/VERSION
+
+RUN bootc container lint

@@ -1,0 +1,5 @@
+bridge/
+art/
+.git/
+**/__pycache__/
+*.pyc

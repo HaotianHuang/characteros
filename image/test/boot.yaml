@@ -1,0 +1,18 @@
+# Boots the test disk image as its own VM on the Mac, to check that the OS comes up.
+# It has no cloud-init, so Lima will never report it "ready"; watch the serial log instead:
+#   ~/.lima/characteros-boot/serial*.log
+vmType: vz
+arch: aarch64
+images:
+- location: "@DISK@"   # filled in by image/test/boot.sh
+  arch: aarch64
+cpus: 4
+memory: 4GiB
+disk: 12GiB
+mounts: []
+plain: true
+video:
+  display: "vz"
+containerd:
+  system: false
+  user: false

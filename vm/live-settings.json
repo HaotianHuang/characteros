@@ -1,0 +1,25 @@
+{
+  "timesinks": [
+    "example.com",
+    "youtube.com",
+    "reddit.com",
+    "tiktok.com"
+  ],
+  "dwell_seconds": 20,
+  "block_minutes": 2,
+  "grace_seconds": 10,
+  "block_step_minutes": 1,
+  "praise_seconds": 45,
+  "break_seconds": 120,
+  "away_seconds": 45,
+  "remark_seconds": 8,
+  "remark_cooldown_seconds": 25,
+  "learn_seconds": 20,
+  "watch_seconds": 15,
+  "attention_seconds": 70,
+  "glance_minutes": [
+    2,
+    3
+  ],
+  "flyby_seconds": 75
+}

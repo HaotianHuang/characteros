@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "CharacterOS tab sense",
+  "version": "0.5.5",
+  "description": "Tells the CharacterOS daemon on this machine which tabs are open and what is in them as they are used (what is in view, scrolling, videos played and replayed, what is selected, copied, pressed and typed, the words in what pages fetch, and what was downloaded, never from mail, banks, messages or password boxes), closes tabs it asks to close, and presses and types inside a page for a character doing a job you asked for. It talks to 127.0.0.1 only.",
+  "permissions": [
+    "tabs",
+    "alarms",
+    "scripting",
+    "debugger",
+    "webRequest",
+    "downloads",
+    "history",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:7878/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "tap.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "sense.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

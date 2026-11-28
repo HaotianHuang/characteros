@@ -1,0 +1,13 @@
+# A test build of the OS image: the real thing plus a beacon that reports on the serial
+# console whether the desktop came up, so a boot can be checked without logging in.
+# Never ship this one.
+ARG BASE=localhost/characteros:latest
+FROM ${BASE}
+COPY image/test/beacon.sh /usr/libexec/characteros-beacon
+COPY image/test/checks.py /usr/libexec/characteros-checks.py
+COPY image/test/websites.py image/test/codecs.html /usr/libexec/characteros-web/
+COPY image/test/characteros-beacon.service /usr/lib/systemd/system/characteros-beacon.service
+# For rehearsing an update: the Mac's own test registry, reached from the test VM without TLS.
+RUN printf '[[registry]]\nlocation = "192.168.5.2:5055"\ninsecure = true\n' > /etc/containers/registries.conf.d/99-characteros-test.conf
+RUN echo "192.168.5.2:5055/characteros-test:next" > /etc/characteros/update-from
+RUN chmod 755 /usr/libexec/characteros-beacon && systemctl enable characteros-beacon.service

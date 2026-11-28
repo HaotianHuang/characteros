@@ -1,0 +1,13 @@
+<html><body><script>
+const v = document.createElement('video'), a = document.createElement('audio');
+const r = {
+  ua: navigator.userAgent.match(/Chrom\w*\/[\d.]+/)[0],
+  h264_mp4: v.canPlayType('video/mp4; codecs="avc1.42E01E"'), aac: a.canPlayType('audio/mp4; codecs="mp4a.40.2"'),
+  mse_h264: MediaSource.isTypeSupported('video/mp4; codecs="avc1.42E01E, mp4a.40.2"'),
+  vp9: MediaSource.isTypeSupported('video/webm; codecs="vp9"'), av1: MediaSource.isTypeSupported('video/mp4; codecs="av01.0.05M.08"'),
+  opus: MediaSource.isTypeSupported('audio/webm; codecs="opus"'), mp3: a.canPlayType('audio/mpeg'),
+  widevine: 'pending', webgl: !!document.createElement('canvas').getContext('webgl') };
+navigator.requestMediaKeySystemAccess('com.widevine.alpha', [{initDataTypes:['cenc'], videoCapabilities:[{contentType:'video/mp4; codecs="avc1.42E01E"'}]}])
+ .then(()=>r.widevine='yes').catch(()=>r.widevine='no').finally(()=>{document.body.innerText='RESULT '+JSON.stringify(r);
+  document.title='PLAYS '+['mse_h264','aac','vp9','av1','opus','mp3'].filter(k=>r[k]).join(' ')+' widevine='+r.widevine+' '+r.ua});
+</script></body></html>

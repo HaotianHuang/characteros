@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=CharacterOS
+Comment=A desktop with characters living on it
+Exec=/usr/share/characteros/desktop/characteros-session
+Type=Application
+DesktopNames=CharacterOS

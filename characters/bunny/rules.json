@@ -1,0 +1,2503 @@
+[
+  {
+    "on": "first.meeting",
+    "do": [
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "say": "Hi! I'm Bunny. I live here.",
+        "seconds": 3
+      },
+      {
+        "anim": "idle"
+      },
+      {
+        "say": "Click me to pat me!",
+        "seconds": 25,
+        "hold": false
+      },
+      {
+        "wait_for": "character.petted",
+        "timeout": 25
+      },
+      {
+        "emote": "heart",
+        "if_happened": true
+      },
+      {
+        "anim": "happy",
+        "if_happened": true
+      },
+      {
+        "say": "That's nice!",
+        "seconds": 2.2,
+        "if_happened": true
+      },
+      {
+        "remember": "pet",
+        "if_happened": true
+      },
+      {
+        "anim": "idle"
+      },
+      {
+        "say": "What's your name?",
+        "seconds": 40,
+        "hold": false
+      },
+      {
+        "ask_name": "Type your name",
+        "timeout": 40
+      },
+      {
+        "anim": "happy",
+        "if_happened": true
+      },
+      {
+        "say": "Hello{comma_name}!",
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      },
+      {
+        "walk_to_dock": true
+      },
+      {
+        "anim": "sniff"
+      },
+      {
+        "say": "These pictures open things. Try one!",
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      },
+      {
+        "say": "The red dot shuts a window.",
+        "seconds": 3.5
+      },
+      {
+        "say": "Pick me up and move me, too!",
+        "seconds": 3.5
+      },
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": 3
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "clock.unset",
+    "do": [
+      {
+        "wait": 4
+      },
+      {
+        "walk_to_dock": "settings"
+      },
+      {
+        "emote": "!"
+      },
+      {
+        "say": "Grown-ups: set the clock here.",
+        "seconds": 6
+      },
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 4,
+    "do": []
+  },
+  {
+    "on": "idle",
+    "chance": 3,
+    "do": [
+      {
+        "wander": true
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 2,
+    "do": [
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          4,
+          9
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.5,
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.5,
+    "do": [
+      {
+        "anim": "sniff"
+      },
+      {
+        "wait": 2.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1,
+    "do": [
+      {
+        "anim": "stretch"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1,
+    "do": [
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1,
+    "do": [
+      {
+        "hop_on_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          5,
+          10
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1,
+    "do": [
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.8,
+    "do": [
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": [
+          20,
+          40
+        ]
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "if": {
+      "hours": [
+        22,
+        7
+      ]
+    },
+    "chance": 6,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": [
+          60,
+          180
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.4,
+    "do": [
+      {
+        "anim": "crouch"
+      },
+      {
+        "wait": 0.9
+      },
+      {
+        "anim": "idle"
+      },
+      {
+        "wander": true
+      },
+      {
+        "wander": true
+      },
+      {
+        "wander": true
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 1
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.petted",
+    "do": [
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "remember": "pet"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.petted",
+    "if": {
+      "remembered": {
+        "pet": 5
+      }
+    },
+    "do": [
+      {
+        "hop": true
+      },
+      {
+        "say": "I like you{comma_name}!",
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.petted",
+    "if": {
+      "remembered": {
+        "pet": 25
+      }
+    },
+    "do": [
+      {
+        "hop": true
+      },
+      {
+        "wait": 0.6
+      },
+      {
+        "hop": true
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": "You are my best friend{comma_name}!",
+        "seconds": 3.5
+      },
+      {
+        "remember": "best_friend"
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.petted",
+    "if": {
+      "remembered": {
+        "pet": 100
+      }
+    },
+    "do": [
+      {
+        "hop": true
+      },
+      {
+        "say": "A hundred pats! Wow!",
+        "seconds": 3
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.back",
+    "if": {
+      "remembered": {
+        "best_friend": [
+          1,
+          null
+        ]
+      }
+    },
+    "chance": 0.6,
+    "do": [
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      }
+    ]
+  },
+  {
+    "on": "character.hopped",
+    "do": [
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.thrown",
+    "do": [
+      {
+        "wait": 1.3
+      },
+      {
+        "set_home": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.dropped",
+    "do": [
+      {
+        "wait": 0.7
+      },
+      {
+        "set_home": true
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.fell",
+    "do": [
+      {
+        "wait": 0.6
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "window.opened",
+    "chance": 0.4,
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          3,
+          6
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "peer.close_tab",
+    "chance": 0.5,
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": "Uh oh.",
+        "seconds": 1.4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "treat.dropped",
+    "do": [
+      {
+        "anim": "idle"
+      },
+      {
+        "walk_to": "$x"
+      },
+      {
+        "take": "$prop"
+      },
+      {
+        "anim": "eat"
+      },
+      {
+        "sound": "eat"
+      },
+      {
+        "wait": 1.8
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "remember": "treat"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "ball.dropped",
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to": "$x"
+      },
+      {
+        "anim": "crouch"
+      },
+      {
+        "wait": 0.4
+      },
+      {
+        "nudge": "$prop"
+      },
+      {
+        "sound": "hop"
+      },
+      {
+        "hop": true
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "remember": "ball"
+      },
+      {
+        "wait": 0.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.away",
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.back",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": "{name}!",
+        "seconds": 1.6,
+        "if_named": true
+      },
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.active",
+    "after": "@break_seconds",
+    "do": [
+      {
+        "anim": "stretch"
+      },
+      {
+        "say": "stretch?",
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "character.placed",
+    "do": [
+      {
+        "wait": 0.5
+      },
+      {
+        "emote": "?"
+      },
+      {
+        "anim": "sniff"
+      },
+      {
+        "wait": 2.2
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": [
+          3,
+          6
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "bedtime",
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 86400
+      }
+    ]
+  },
+  {
+    "on": "morning",
+    "do": [
+      {
+        "anim": "stretch"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.5,
+    "do": [
+      {
+        "look_at_window": true
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.2,
+    "do": [
+      {
+        "approach": "any"
+      },
+      {
+        "anim": "crouch"
+      },
+      {
+        "announce": "play"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "peer.play",
+    "do": [
+      {
+        "wait": 0.6
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "wait": 1.4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "focus.dwell",
+    "if": {
+      "app_id": "@drawing_apps"
+    },
+    "after": "@watch_seconds",
+    "chance": 0.7,
+    "do": [
+      {
+        "look_at_window": true
+      },
+      {
+        "anim": "sit_happy"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "wait": [
+          4,
+          8
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.active",
+    "after": "@attention_seconds",
+    "do": [
+      {
+        "walk_to_dock": true
+      },
+      {
+        "look_at_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "emote": "?"
+      },
+      {
+        "wait_for": "character.petted",
+        "timeout": 25
+      },
+      {
+        "emote": "heart",
+        "if_happened": true
+      },
+      {
+        "sound": "pet",
+        "if_happened": true
+      },
+      {
+        "anim": "sit_happy",
+        "if_happened": true
+      },
+      {
+        "remember": "pet",
+        "if_happened": true
+      },
+      {
+        "wait": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "tab.not_allowed",
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": "Not that one.",
+        "seconds": 2.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "how are you",
+        "how do you feel",
+        "are you ok",
+        "are you okay",
+        "you alright"
+      ]
+    },
+    "do": [
+      {
+        "say": [
+          "I feel {mood} today!",
+          "{mood}. Very {mood}.",
+          "A bit {mood} today. And you?"
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "someone else",
+        "somebody else",
+        "my turn",
+        "not me",
+        "switch"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": "It is just you and me here. A grown-up can add someone on their card.",
+        "seconds": 5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "someone was mean",
+        "was mean to me",
+        "bullied",
+        "bully",
+        "picked on",
+        "called me names",
+        "left me out",
+        "laughed at me",
+        "nobody likes me",
+        "no one likes me",
+        "hit me",
+        "pushed me"
+      ]
+    },
+    "do": [
+      {
+        "confide": "someone being unkind to them"
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": [
+          "That is not okay, and it is not your fault.",
+          "I am sorry that happened. You did nothing wrong."
+        ],
+        "seconds": 4.5
+      },
+      {
+        "say": "Tell a grown-up you trust. I will stay right here.",
+        "seconds": 5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "i am sad",
+        "i'm sad",
+        "im sad",
+        "feel sad",
+        "i am lonely",
+        "i'm lonely",
+        "feel lonely",
+        "i want to cry",
+        "i hate myself",
+        "i am stupid",
+        "i'm stupid",
+        "nobody cares"
+      ]
+    },
+    "do": [
+      {
+        "confide": "feeling sad"
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": [
+          "I am sorry you feel that way. I am glad you told me.",
+          "That sounds hard. I am here with you."
+        ],
+        "seconds": 4.5
+      },
+      {
+        "say": "A hug from a grown-up helps. Shall we tell one?",
+        "seconds": 5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "i am scared",
+        "i'm scared",
+        "im scared",
+        "i am worried",
+        "i'm worried",
+        "frightened",
+        "i had a nightmare",
+        "bad dream"
+      ]
+    },
+    "do": [
+      {
+        "confide": "feeling scared or worried"
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": [
+          "It is all right to be scared. I am right here.",
+          "I am here. You are safe with me."
+        ],
+        "seconds": 4.5
+      },
+      {
+        "say": "Tell a grown-up what scared you. They will want to know.",
+        "seconds": 5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "call you",
+        "name you",
+        "your name is",
+        "you are called",
+        "you're called",
+        "youre called"
+      ]
+    },
+    "do": [
+      {
+        "take_nickname": true
+      },
+      {
+        "anim": "happy",
+        "if_happened": true
+      },
+      {
+        "hop": true,
+        "if_happened": true
+      },
+      {
+        "say": [
+          "{my_name}! I like it.",
+          "{my_name}. That is me now!",
+          "I am {my_name}! Say it again?"
+        ],
+        "seconds": 3.5,
+        "if_happened": true
+      },
+      {
+        "say": "What will you call me?",
+        "seconds": 3,
+        "if_happened": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "what is your name",
+        "what's your name",
+        "whats your name",
+        "who are you"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "I am {my_name}. You named me!",
+          "{my_name}! You chose it."
+        ],
+        "seconds": 3.5,
+        "if_knows": "nickname"
+      },
+      {
+        "say": "I am {my_name}. You can call me anything you like.",
+        "seconds": 4,
+        "if_knows_not": "nickname"
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "love you",
+        "love u"
+      ]
+    },
+    "do": [
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": [
+          "I love you too{comma_name}!",
+          "Me too{comma_name}!",
+          "You are my favourite person."
+        ],
+        "seconds": 3
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "what do i like",
+        "what do you know about me",
+        "do you remember",
+        "do you know me"
+      ]
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": [
+          "You like {a_like}. I remembered!",
+          "{a_like}! You told me."
+        ],
+        "seconds": 3.5,
+        "if_knows": "a_like"
+      },
+      {
+        "say": "Tell me what you like, and I will remember.",
+        "seconds": 3.5,
+        "if_knows_not": "a_like"
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "i like",
+        "i love",
+        "i adore",
+        "my favourite",
+        "my favorite",
+        "i'm into",
+        "im into",
+        "i am into"
+      ]
+    },
+    "do": [
+      {
+        "take_like": true
+      },
+      {
+        "anim": "happy",
+        "if_happened": true
+      },
+      {
+        "say": [
+          "{new_like}! I will remember that.",
+          "You like {new_like}? Me too!",
+          "Ooh, {new_like}. Tell me more one day."
+        ],
+        "seconds": 3.5,
+        "if_happened": true
+      },
+      {
+        "say": "What do you like best?",
+        "seconds": 3,
+        "if_happened": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "bored",
+        "what shall",
+        "what can i do",
+        "nothing to do"
+      ],
+      "knows": "untried"
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "{untried_app}"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "You have not tried {untried} this week. Shall we?",
+          "How about some {untried}? It has been a while."
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "bored",
+        "what shall",
+        "what can i do",
+        "nothing to do"
+      ],
+      "knows": "a_like"
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "draw"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "Draw me {a_like}!",
+          "Shall we draw {a_like}?"
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "joke",
+        "funny",
+        "laugh"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "How does a bunny keep its fur neat? With a hare brush!",
+          "What do you call a happy bunny? A hop-timist!",
+          "What is a bunny's favourite music? Hip hop!",
+          "Why did the bunny cross the road? It was the chicken's day off!"
+        ],
+        "seconds": 5
+      },
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "bored",
+        "what shall",
+        "what can i do",
+        "nothing to do"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "learn"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "say": "Let's play a learning game!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "hide",
+        "seek",
+        "peek"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": "Count to five!",
+        "seconds": 2.2
+      },
+      {
+        "wander": true
+      },
+      {
+        "wander": true
+      },
+      {
+        "anim": "hide"
+      },
+      {
+        "wait_for": "character.petted",
+        "timeout": 45
+      },
+      {
+        "anim": "happy",
+        "if_happened": true
+      },
+      {
+        "hop": true,
+        "if_happened": true
+      },
+      {
+        "say": "You found me!",
+        "seconds": 2.5,
+        "if_happened": true
+      },
+      {
+        "remember": "found",
+        "if_happened": true
+      },
+      {
+        "anim": "idle",
+        "if_happened": false
+      },
+      {
+        "say": "Here I am!",
+        "seconds": 2.5,
+        "if_happened": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "my name is",
+        "call me",
+        "my name's"
+      ]
+    },
+    "do": [
+      {
+        "take_name": true
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Hello{comma_name}!",
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "play",
+        "fetch",
+        "game"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "sound": "pet"
+      },
+      {
+        "hop": true
+      },
+      {
+        "wait": 0.8
+      },
+      {
+        "wander": true
+      },
+      {
+        "wander": true
+      },
+      {
+        "anim": "crouch"
+      },
+      {
+        "wait": 0.8
+      },
+      {
+        "hop": true
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "goodnight",
+        "good night",
+        "sleep",
+        "bedtime"
+      ]
+    },
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 600
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "draw",
+        "paint",
+        "colour",
+        "color"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "draw"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Press the pencil to draw!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "write",
+        "type"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "write"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Press the page to write!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "internet",
+        "web",
+        "look up",
+        "search",
+        "wiki"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "web"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Press the globe for the web!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "learn",
+        "puzzle",
+        "numbers",
+        "spell"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "learn"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Press the apple to learn!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "file",
+        "saved",
+        "folder",
+        "my things",
+        "find my"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "files"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Your things are in the folder!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "turn off",
+        "shut down",
+        "switch off",
+        "turn it off"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "power"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Press the red ring. It asks first.",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "treat",
+        "hungry",
+        "feed",
+        "food",
+        "strawberry"
+      ]
+    },
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_dock": "treat"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": "Press the strawberry!",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "help",
+        "how do",
+        "where is",
+        "what can"
+      ]
+    },
+    "do": [
+      {
+        "walk_to_dock": true
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "say": "Press a picture down here!",
+        "seconds": 3
+      },
+      {
+        "say": "Ask me: draw, write, web, learn.",
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "i hate you",
+        "go away",
+        "you are stupid",
+        "you're stupid",
+        "shut up",
+        "you are dumb",
+        "you're dumb",
+        "you are ugly"
+      ]
+    },
+    "do": [
+      {
+        "anim": "sit"
+      },
+      {
+        "say": [
+          "Oh. That makes me sad.",
+          "That hurt my feelings.",
+          "I will give you some room."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "remember": "hurt"
+      },
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "wait": 6
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "sorry",
+        "i didn't mean",
+        "i did not mean"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": [
+          "That is all right{comma_name}. Friends again!",
+          "Thank you for saying sorry."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "do you like me",
+        "are you my friend",
+        "are we friends",
+        "be my friend"
+      ]
+    },
+    "do": [
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "I like you very much{comma_name}.",
+          "You are my friend{comma_name}.",
+          "Of course! Always."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "thank you",
+        "thanks"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "You are welcome{comma_name}!",
+          "Any time!"
+        ],
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "bye",
+        "see you later",
+        "see you tomorrow"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "Bye{comma_name}!",
+          "See you soon{comma_name}!"
+        ],
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "if": {
+      "said_contains": [
+        "hello",
+        "hi ",
+        "hiya",
+        "hey",
+        "good morning"
+      ]
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": [
+          "Hello{comma_name}!",
+          "Hi{comma_name}!",
+          "Hello there{comma_name}!"
+        ],
+        "seconds": 2.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "user.said",
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "think": "They are talking to you; what they said is in they_said. Answer them in character, in one short line. If they ask you to do something on the computer, say kindly that you can only do what your rules allow.",
+        "learn": true,
+        "seconds": 4.5
+      },
+      {
+        "say": "…!",
+        "seconds": 1.6,
+        "if_thought": false
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "goodbye",
+    "do": [
+      {
+        "say": "Bye{comma_name}!",
+        "seconds": 3,
+        "hold": false
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      }
+    ]
+  },
+  {
+    "on": "peer.arrived",
+    "do": [
+      {
+        "wait": 1.2
+      },
+      {
+        "emote": "!"
+      },
+      {
+        "approach": true
+      },
+      {
+        "anim": "sniff"
+      },
+      {
+        "wait": 1.6
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "homework.start",
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "sit"
+      }
+    ]
+  },
+  {
+    "on": "homework.done",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": "Let's play!",
+        "seconds": 2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "page.unkind",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "anim": "sit"
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": "Tell a grown-up.",
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "on": "page.secret",
+    "do": [
+      {
+        "emote": "!"
+      },
+      {
+        "walk_to_window": true
+      },
+      {
+        "say": "Tell a grown-up!",
+        "seconds": 4
+      },
+      {
+        "anim": "sit"
+      }
+    ]
+  },
+  {
+    "on": "session.start",
+    "if": {
+      "away_days": [
+        2,
+        null
+      ]
+    },
+    "do": [
+      {
+        "wait": 2
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "emote": "heart"
+      },
+      {
+        "say": "I missed you{comma_name}! {away_days} days!",
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "session.start",
+    "if": {
+      "knows": "favourite",
+      "away_days": [
+        0,
+        1
+      ]
+    },
+    "chance": 0.6,
+    "do": [
+      {
+        "wait": 3
+      },
+      {
+        "say": [
+          "More {favourite} today{comma_name}?",
+          "Hello again{comma_name}. {favourite} today?",
+          "I liked your {favourite} yesterday."
+        ],
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 0.12,
+    "if": {
+      "knows": "a_like"
+    },
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": [
+          "I was thinking about {a_like}.",
+          "Do you still like {a_like}?",
+          "Shall we draw {a_like} one day?",
+          "Tell me more about {a_like}!"
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "system.updated",
+    "do": [
+      {
+        "wait": 6
+      },
+      {
+        "anim": "stretch"
+      },
+      {
+        "say": [
+          "I feel new today!",
+          "The computer learned new things while you were away.",
+          "Everything got a little better overnight."
+        ],
+        "seconds": 4
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "tab.over_budget",
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": "All done for today!",
+        "seconds": 3
+      },
+      {
+        "walk_to_dock": "draw"
+      },
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.2,
+    "if": {
+      "mood": "sleepy"
+    },
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": [
+          40,
+          90
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.2,
+    "if": {
+      "mood": "playful"
+    },
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "wander": true
+      },
+      {
+        "hop": true
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "idle",
+    "chance": 1.2,
+    "if": {
+      "mood": "curious"
+    },
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "emote": "?"
+      },
+      {
+        "anim": "tilt"
+      },
+      {
+        "wait": [
+          3,
+          6
+        ]
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.start",
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "say": [
+          "{time_left}. I'll keep quiet.",
+          "{time_left} of quiet. Off you go.",
+          "Right. {time_left}. Not a sound."
+        ],
+        "seconds": 3
+      },
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.hush",
+    "interruptible": true,
+    "do": [
+      {
+        "walk_home": true
+      },
+      {
+        "anim": "yawn"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.done",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "hop": true
+      },
+      {
+        "say": [
+          "{duration}. Done!",
+          "That was {duration}. Stretch?",
+          "{duration} of work. Have some water."
+        ],
+        "seconds": 3.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "deepwork.over",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 1.5
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "tab.distraction",
+    "interruptible": true,
+    "do": [
+      {
+        "anim": "tilt"
+      },
+      {
+        "say": [
+          "Not now. {time_left} to go.",
+          "{host} can wait. {time_left}.",
+          "Later. {time_left} left."
+        ],
+        "seconds": 3
+      },
+      {
+        "anim": "sleep"
+      },
+      {
+        "wait": 14400
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  },
+  {
+    "on": "night.lifted",
+    "do": [
+      {
+        "anim": "happy"
+      },
+      {
+        "wait": 1.2
+      },
+      {
+        "anim": "idle"
+      }
+    ]
+  }
+]

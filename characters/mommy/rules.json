@@ -1,0 +1,132 @@
+[
+  {
+    "on": "focus.dwell",
+    "if": {
+      "app_id": "@work_apps"
+    },
+    "after": "@break_seconds",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "say": "That's {duration}, sweetheart. Stand up. Drink something.",
+        "seconds": 3
+      },
+      {
+        "remember": "break"
+      },
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "focus.dwell",
+    "if": {
+      "app_id": "@work_apps"
+    },
+    "after": "@praise_seconds",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "say": "Look at you go. I knew you had it in you.",
+        "seconds": 2.5
+      },
+      {
+        "think": "They have been working without a break for a good while; the details are in the observed data. Tell them you are proud of them in one warm, slightly teasing line.",
+        "seconds": 3
+      },
+      {
+        "remember": "praise"
+      },
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "tab.dwell",
+    "if": {
+      "host": "@timesinks"
+    },
+    "after": "@dwell_seconds",
+    "do": [
+      {
+        "walk_to_window": true
+      },
+      {
+        "say": "Still on {host}, darling? I'm not angry. I'm just watching.",
+        "seconds": 3
+      },
+      {
+        "remember": "warning"
+      },
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "peer.scolding",
+    "do": [
+      {
+        "wait": 5.5
+      },
+      {
+        "say": "Listen to the Teacher, sweetheart. I'd hate to be disappointed.",
+        "seconds": 3
+      }
+    ]
+  },
+  {
+    "on": "peer.fetch_work",
+    "do": [
+      {
+        "wait": 1.5
+      },
+      {
+        "say": "There. Doesn't that feel better?",
+        "seconds": 2.2
+      }
+    ]
+  },
+  {
+    "on": "character.grabbed",
+    "do": [
+      {
+        "say": "Oh! Careful with me, darling.",
+        "seconds": 1.8
+      }
+    ]
+  },
+  {
+    "on": "character.thrown",
+    "do": [
+      {
+        "wait": 1.0
+      },
+      {
+        "say": "Well. That was forward.",
+        "seconds": 2
+      },
+      {
+        "walk_home": true
+      }
+    ]
+  },
+  {
+    "on": "peer.thrown",
+    "do": [
+      {
+        "wait": 2.2
+      },
+      {
+        "say": "Play nicely, you two.",
+        "seconds": 2
+      }
+    ]
+  }
+]

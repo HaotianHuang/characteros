@@ -1,0 +1,10 @@
+[Unit]
+Description=CharacterOS boot beacon (test builds only)
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/libexec/characteros-beacon
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

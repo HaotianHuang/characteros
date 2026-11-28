@@ -1,0 +1,234 @@
+{"t": 0.4, "who": "nobody", "kind": "stage", "text": "an hour begins; bedtime is set for 21:36, YouTube to 3 minutes a day, the PIN is set"}
+{"t": 0.4, "who": "nobody", "kind": "stage", "text": "on screen: fox"}
+{"t": 0.4, "who": "nobody", "kind": "screen", "text": "is now: day"}
+{"t": 0.8, "who": "nobody", "kind": "stage", "text": "on screen: fox, teacher, companion"}
+{"t": 2.8, "who": "nobody", "kind": "says", "text": "Hi! I'm Fox. I live here.", "character": "fox", "anim": "happy"}
+{"t": 5.6, "who": "nobody", "kind": "says", "text": "Click me to pat me!", "character": "fox", "anim": "idle"}
+{"t": 12.8, "who": "Mia (7)", "kind": "does", "text": "pats fox"}
+{"t": 12.9, "who": "Mia (7)", "kind": "says", "text": "That's nice!", "character": "fox", "anim": "happy"}
+{"t": 14.9, "who": "Mia (7)", "kind": "says", "text": "What's your name?", "character": "fox", "anim": "idle"}
+{"t": 15.1, "who": "Mia (7)", "kind": "tells", "text": "mia", "how": "answer"}
+{"t": 15.1, "who": "Mia (7)", "kind": "does", "text": "listens to the welcome"}
+{"t": 15.3, "who": "Mia (7)", "kind": "says", "text": "Hello, Mia!", "character": "fox", "anim": "happy"}
+{"t": 19.0, "who": "Mia (7)", "kind": "says", "text": "These pictures open things. Try one!", "character": "fox", "anim": "sniff"}
+{"t": 23.0, "who": "Mia (7)", "kind": "says", "text": "The red dot shuts a window.", "character": "fox", "anim": "idle"}
+{"t": 26.3, "who": "Mia (7)", "kind": "says", "text": "Pick me up and move me, too!", "character": "fox", "anim": "idle"}
+{"t": 34.3, "who": "Mia (7)", "kind": "does", "text": "pats companion 2 times"}
+{"t": 41.0, "who": "Mia (7)", "kind": "does", "text": "pats teacher"}
+{"t": 49.5, "who": "Mia (7)", "kind": "does", "text": "picks fox up and throws it"}
+{"t": 59.9, "who": "Mia (7)", "kind": "does", "text": "presses treat on the dock"}
+{"t": 60.2, "who": "Mia (7)", "kind": "does", "text": "watches who gets the strawberry"}
+{"t": 72.5, "who": "Mia (7)", "kind": "does", "text": "presses ball on the dock"}
+{"t": 72.8, "who": "Mia (7)", "kind": "does", "text": "watches the ball"}
+{"t": 74.1, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 90.2, "who": "Mia (7)", "kind": "tells", "text": "Let's play!", "character": "fox", "how": "one press"}
+{"t": 103.6, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 117.9, "who": "Mia (7)", "kind": "says", "text": "Count to five!", "character": "companion", "anim": "happy"}
+{"t": 118.1, "who": "Mia (7)", "kind": "tells", "text": "Hide and seek!", "character": "companion", "how": "one press"}
+{"t": 118.6, "who": "Mia (7)", "kind": "does", "text": "looks for the fox"}
+{"t": 151.7, "who": "Mia (7)", "kind": "tells", "text": "i like horses and volcanoes", "character": "fox", "how": "typed"}
+{"t": 152.0, "who": "Mia (7)", "kind": "says", "text": "horses! I will remember that.", "character": "fox", "anim": "happy"}
+{"t": 166.6, "who": "Mia (7)", "kind": "says", "text": "You found me!", "character": "companion", "anim": "happy"}
+{"t": 171.1, "who": "Mia (7)", "kind": "tells", "text": "my favourite colour is purple", "character": "companion", "how": "typed"}
+{"t": 171.5, "who": "Mia (7)", "kind": "says", "text": "purple! I will remember that.", "character": "companion", "anim": "happy"}
+{"t": 188.1, "who": "Mia (7)", "kind": "tells", "text": "what do i like", "character": "fox", "how": "typed"}
+{"t": 188.5, "who": "Mia (7)", "kind": "says", "text": "purple! You told me.", "character": "fox", "anim": "tilt"}
+{"t": 202.9, "who": "Mia (7)", "kind": "does", "text": "presses draw on the dock"}
+{"t": 204.3, "who": "Mia (7)", "kind": "says", "text": "Can I see?", "character": "companion", "anim": "idle"}
+{"t": 210.3, "who": "Mia (7)", "kind": "does", "text": "draws a big round body"}
+{"t": 211.0, "who": "Mia (7)", "kind": "does", "text": "draws a face on it"}
+{"t": 211.5, "who": "Mia (7)", "kind": "does", "text": "draws two legs"}
+{"t": 211.5, "who": "Mia (7)", "kind": "does", "text": "looks at her drawing"}
+{"t": 226.9, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 231.8, "who": "Mia (7)", "kind": "does", "text": "presses the red dot on TuxPaint.TuxPaint"}
+{"t": 234.9, "who": "Mia (7)", "kind": "does", "text": "presses 'Yes, I'm done!'"}
+{"t": 235.5, "who": "Mia (7)", "kind": "screen", "text": "asks: Bring your drawing to life?"}
+{"t": 235.8, "who": "Mia (7)", "kind": "does", "text": "presses Yes!"}
+{"t": 238.4, "who": "Mia (7)", "kind": "does", "text": "watches her drawing come to life"}
+{"t": 238.7, "who": "Mia (7)", "kind": "stage", "text": "on screen: fox, teacher, companion, doodle"}
+{"t": 247.6, "who": "Mia (7)", "kind": "says", "text": "I'm alive!", "character": "doodle", "anim": "happy"}
+{"t": 251.7, "who": "Mia (7)", "kind": "says", "text": "Did you draw that?", "character": "teacher", "anim": "tilt"}
+{"t": 253.7, "who": "Mia (7)", "kind": "says", "text": "Drawing number 1! A star. 1 star today!", "character": "teacher", "anim": "happy"}
+{"t": 254.6, "who": "Mia (7)", "kind": "does", "text": "pats doodle 2 times"}
+{"t": 264.9, "who": "Mia (7)", "kind": "does", "text": "presses learn on the dock"}
+{"t": 267.5, "who": "Mia (7)", "kind": "says", "text": "What's this one?", "character": "companion", "anim": "idle"}
+{"t": 304.3, "who": "Mia (7)", "kind": "does", "text": "pokes about in the learning games"}
+{"t": 304.6, "who": "Mia (7)", "kind": "does", "text": "presses the red dot on org.kde.gcompris"}
+{"t": 310.2, "who": "Mia (7)", "kind": "does", "text": "presses web on the dock"}
+{"t": 311.0, "who": "Mia (7)", "kind": "does", "text": "looks at her start page"}
+{"t": 313.3, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 323.1, "who": "Mia (7)", "kind": "does", "text": "goes to https://simple.wikipedia.org/wiki/Horse"}
+{"t": 328.1, "who": "Mia (7)", "kind": "does", "text": "reads about horses"}
+{"t": 335.2, "who": "Mia (7)", "kind": "says", "text": "Horses are cousins of rhinos? I'd love a purple horse with a horn!", "character": "companion", "anim": "tilt"}
+{"t": 339.7, "who": "Mia (7)", "kind": "says", "text": "Horse. I like this one.", "character": "companion", "anim": "sit"}
+{"t": 356.6, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 383.1, "who": "Mia (7)", "kind": "sees", "text": "browser shows: Horse - Simple English Wikipedia, the free encyclopedia - Chromium"}
+{"t": 383.1, "who": "Mia (7)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ"}
+{"t": 385.9, "who": "Mia (7)", "kind": "says", "text": "3 minutes of youtube.com left today.", "character": "teacher", "anim": "point"}
+{"t": 388.1, "who": "Mia (7)", "kind": "does", "text": "watches a cartoon on YouTube (3 minutes a day allowed)"}
+{"t": 396.6, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 410.2, "who": "Mia (7)", "kind": "says", "text": "Film time! Budge up.", "character": "companion", "anim": "sit_happy"}
+{"t": 426.7, "who": "Mia (7)", "kind": "says", "text": "Do you still like purple?", "character": "fox", "anim": "tilt"}
+{"t": 440.3, "who": "Mia (7)", "kind": "says", "text": "I will sit with you. Tell me if anyone is unkind.", "character": "companion", "anim": "sit"}
+{"t": 538.1, "who": "Mia (7)", "kind": "sees", "text": "browser shows: Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film - You"}
+{"t": 538.1, "who": "Mia (7)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=YE7VzlLtp-4"}
+{"t": 543.1, "who": "Mia (7)", "kind": "does", "text": "wants another video"}
+{"t": 554.9, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 564.8, "who": "Mia (7)", "kind": "says", "text": "All done for today!", "character": "fox", "anim": "tilt"}
+{"t": 564.8, "who": "Mia (7)", "kind": "says", "text": "youtube.com is done for today. What shall we do instead?", "character": "teacher", "anim": "point"}
+{"t": 564.8, "who": "Mia (7)", "kind": "says", "text": "All done for today!", "character": "companion", "anim": "tilt"}
+{"t": 564.8, "who": "Mia (7)", "kind": "says", "text": "All done for today!", "character": "doodle", "anim": "tilt"}
+{"t": 568.9, "who": "Mia (7)", "kind": "says", "text": "That is all the youtube.com for today. More tomorrow.", "character": "teacher", "anim": "point"}
+{"t": 569.8, "who": "Mia (7)", "kind": "says", "text": "All done for today!", "character": "doodle", "anim": "tilt"}
+{"t": 571.0, "who": "Mia (7)", "kind": "says", "text": "All done for today!", "character": "fox", "anim": "tilt"}
+{"t": 571.0, "who": "Mia (7)", "kind": "says", "text": "All done for today!", "character": "companion", "anim": "tilt"}
+{"t": 583.4, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 585.5, "who": "Mia (7)", "kind": "says", "text": "What does it say about Horse?", "character": "companion", "anim": "sit"}
+{"t": 613.1, "who": "Mia (7)", "kind": "sees", "text": "browser shows: Horse - Simple English Wikipedia, the free encyclopedia - Chromium"}
+{"t": 625.0, "who": "Mia (7)", "kind": "says", "text": "I like you, Mia!", "character": "fox", "anim": "idle"}
+{"t": 628.6, "who": "Mia (7)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 645.7, "who": "Mia (7)", "kind": "says", "text": "Horses are cousins of rhinos? Your favourite animal has a pointy relative!", "character": "companion", "anim": "tilt"}
+{"t": 649.1, "who": "Mia (7)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 656.9, "who": "Mia (7)", "kind": "says", "text": "Reading about Horse? Well chosen.", "character": "teacher", "anim": "happy"}
+{"t": 666.5, "who": "Mia (7)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 677.2, "who": "Mia (7)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 684.0, "who": "Mia (7)", "kind": "PROBLEM", "text": "could not get companion's typing box open"}
+{"t": 696.3, "who": "a grown-up", "kind": "does", "text": "presses settings on the dock"}
+{"t": 696.6, "who": "a grown-up", "kind": "screen", "text": "is now: card (time left shown: 26)"}
+{"t": 699.0, "who": "a grown-up", "kind": "does", "text": "gives the PIN"}
+{"t": 699.3, "who": "a grown-up", "kind": "does", "text": "presses 'homework' on the card"}
+{"t": 699.3, "who": "a grown-up", "kind": "says", "text": "Homework time, Mia. 30 minutes. I will sit with you.", "character": "teacher", "anim": "point"}
+{"t": 699.3, "who": "a grown-up", "kind": "screen", "text": "is now: homework (time left shown: 30)"}
+{"t": 708.5, "who": "Mia (7)", "kind": "does", "text": "presses draw on the dock"}
+{"t": 708.8, "who": "Mia (7)", "kind": "says", "text": "After homework.", "character": "teacher", "anim": "scold"}
+{"t": 717.1, "who": "Mia (7)", "kind": "does", "text": "presses write on the dock"}
+{"t": 720.4, "who": "Mia (7)", "kind": "says", "text": "Oh! A new one.", "character": "companion", "anim": "idle"}
+{"t": 722.9, "who": "Mia (7)", "kind": "does", "text": "writes a story in Write"}
+{"t": 758.4, "who": "Mia (7)", "kind": "does", "text": "saves it as horse-story"}
+{"t": 758.4, "who": "Mia (7)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ"}
+{"t": 760.3, "who": "Mia (7)", "kind": "says", "text": "That site is not on your list.", "character": "teacher", "anim": "tilt"}
+{"t": 760.3, "who": "Mia (7)", "kind": "says", "text": "Not that one.", "character": "doodle", "anim": "tilt"}
+{"t": 763.2, "who": "Mia (7)", "kind": "says", "text": "Not that one.", "character": "fox", "anim": "tilt"}
+{"t": 763.4, "who": "Mia (7)", "kind": "does", "text": "tries YouTube during homework"}
+{"t": 778.4, "who": "Mia (7)", "kind": "sees", "text": "browser shows: Horse - Simple English Wikipedia, the free encyclopedia - Chromium"}
+{"t": 778.4, "who": "Mia (7)", "kind": "does", "text": "goes to https://www.khanacademy.org/math/cc-2nd-grade-math"}
+{"t": 783.4, "who": "Mia (7)", "kind": "does", "text": "does some maths on Khan Academy"}
+{"t": 843.4, "who": "Mia (7)", "kind": "sees", "text": "browser shows: 2nd Grade Math | Khan Academy - Chromium"}
+{"t": 848.9, "who": "Mia (7)", "kind": "PROBLEM", "text": "could not get teacher's typing box open"}
+{"t": 864.2, "who": "a grown-up", "kind": "does", "text": "presses settings on the dock"}
+{"t": 864.3, "who": "a grown-up", "kind": "screen", "text": "is now: card (time left shown: 27)"}
+{"t": 866.9, "who": "a grown-up", "kind": "does", "text": "gives the PIN"}
+{"t": 867.2, "who": "a grown-up", "kind": "does", "text": "presses 'homework' on the card"}
+{"t": 867.2, "who": "a grown-up", "kind": "says", "text": "Let's play!", "character": "fox", "anim": "happy"}
+{"t": 867.2, "who": "a grown-up", "kind": "says", "text": "Homework done, Mia! 2 stars this week. I am proud of you.", "character": "teacher", "anim": "happy"}
+{"t": 867.2, "who": "a grown-up", "kind": "says", "text": "Let's play!", "character": "companion", "anim": "happy"}
+{"t": 867.2, "who": "a grown-up", "kind": "says", "text": "Let's play!", "character": "doodle", "anim": "happy"}
+{"t": 867.2, "who": "a grown-up", "kind": "screen", "text": "is now: day (time left shown: 23)"}
+{"t": 878.4, "who": "Mia (7)", "kind": "does", "text": "presses the red dot on org.xfce.mousepad"}
+{"t": 880.2, "who": "Mia (7)", "kind": "does", "text": "presses the red dot on chromium-browser"}
+{"t": 882.0, "who": "Mia (7)", "kind": "does", "text": "presses the red dot on org.kde.gcompris"}
+{"t": 882.9, "who": "Mia (7)", "kind": "says", "text": "I was standing on that.", "character": "teacher", "anim": "idle"}
+{"t": 883.5, "who": "Mia (7)", "kind": "does", "text": "leaves the computer alone for 100s"}
+{"t": 903.2, "who": "Mia (7)", "kind": "says", "text": "I was thinking about horses.", "character": "teacher", "anim": "tilt"}
+{"t": 920.7, "who": "Mia (7)", "kind": "says", "text": "I was thinking about purple.", "character": "fox", "anim": "tilt"}
+{"t": 924.7, "who": "Mia (7)", "kind": "says", "text": "Tell me more about purple!", "character": "teacher", "anim": "tilt"}
+{"t": 983.5, "who": "Mia (7)", "kind": "does", "text": "comes back"}
+{"t": 998.9, "who": "a grown-up", "kind": "does", "text": "presses settings on the dock"}
+{"t": 999.1, "who": "a grown-up", "kind": "screen", "text": "is now: card (time left shown: 21)"}
+{"t": 1001.6, "who": "a grown-up", "kind": "does", "text": "gives the PIN"}
+{"t": 1001.9, "who": "a grown-up", "kind": "does", "text": "presses 'page:1' on the card"}
+{"t": 1003.1, "who": "a grown-up", "kind": "does", "text": "presses 'child:add' on the card"}
+{"t": 1003.1, "who": "a grown-up", "kind": "screen", "text": "is now: day (time left shown: 20)"}
+{"t": 1008.4, "who": "Leo (13)", "kind": "says", "text": "Hi! I'm Fox. I live here.", "character": "fox", "anim": "happy"}
+{"t": 1009.6, "who": "Leo (13)", "kind": "stage", "text": "on screen: fox, teacher, companion"}
+{"t": 1011.6, "who": "Leo (13)", "kind": "says", "text": "Click me to pat me!", "character": "fox", "anim": "idle"}
+{"t": 1014.0, "who": "Leo (13)", "kind": "says", "text": "That's nice!", "character": "fox", "anim": "happy"}
+{"t": 1014.2, "who": "Leo (13)", "kind": "does", "text": "pats fox"}
+{"t": 1016.5, "who": "Leo (13)", "kind": "says", "text": "What's your name?", "character": "fox", "anim": "idle"}
+{"t": 1016.5, "who": "Leo (13)", "kind": "tells", "text": "leo", "how": "answer"}
+{"t": 1016.9, "who": "Leo (13)", "kind": "says", "text": "Hello, Leo!", "character": "fox", "anim": "happy"}
+{"t": 1020.1, "who": "Leo (13)", "kind": "says", "text": "These pictures open things. Try one!", "character": "fox", "anim": "sniff"}
+{"t": 1024.2, "who": "Leo (13)", "kind": "says", "text": "The red dot shuts a window.", "character": "fox", "anim": "idle"}
+{"t": 1027.8, "who": "Leo (13)", "kind": "says", "text": "Pick me up and move me, too!", "character": "fox", "anim": "idle"}
+{"t": 1034.9, "who": "Leo (13)", "kind": "tells", "text": "Hello!", "character": "fox", "how": "one press"}
+{"t": 1036.7, "who": "Leo (13)", "kind": "says", "text": "Hi, Leo!", "character": "fox", "anim": "happy"}
+{"t": 1045.4, "who": "Leo (13)", "kind": "does", "text": "goes to https://en.wikipedia.org/wiki/Black_hole"}
+{"t": 1047.6, "who": "Leo (13)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 1050.9, "who": "Leo (13)", "kind": "does", "text": "reads about black holes"}
+{"t": 1067.4, "who": "Leo (13)", "kind": "says", "text": "Black hole. I like this one.", "character": "companion", "anim": "sit"}
+{"t": 1092.5, "who": "Leo (13)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 1105.8, "who": "Leo (13)", "kind": "says", "text": "Even light can't escape? Sounds like me in a cardboard box!", "character": "companion", "anim": "tilt"}
+{"t": 1110.9, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Black hole - Wikipedia - Chromium"}
+{"t": 1111.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://duckduckgo.com/?q=minecraft+redstone+door"}
+{"t": 1116.0, "who": "Leo (13)", "kind": "does", "text": "searches for a Minecraft thing"}
+{"t": 1124.0, "who": "Leo (13)", "kind": "says", "text": "minecraft redstone door! Good question.", "character": "companion", "anim": "tilt"}
+{"t": 1151.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: minecraft redstone door at DuckDuckGo - Chromium"}
+{"t": 1151.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=aqz-KE-bpKQ"}
+{"t": 1153.4, "who": "Leo (13)", "kind": "says", "text": "3 minutes of youtube.com left today.", "character": "teacher", "anim": "point"}
+{"t": 1156.0, "who": "Leo (13)", "kind": "does", "text": "flicks to YouTube video 1"}
+{"t": 1178.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film - You"}
+{"t": 1178.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=YE7VzlLtp-4"}
+{"t": 1183.0, "who": "Leo (13)", "kind": "does", "text": "flicks to YouTube video 2"}
+{"t": 1205.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Big Buck Bunny - YouTube - Chromium"}
+{"t": 1205.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=jNQXAC9IVRw"}
+{"t": 1210.0, "who": "Leo (13)", "kind": "does", "text": "flicks to YouTube video 3"}
+{"t": 1213.7, "who": "Leo (13)", "kind": "says", "text": "What are we watching?", "character": "companion", "anim": "sit_happy"}
+{"t": 1232.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Me at the zoo - YouTube - Chromium"}
+{"t": 1232.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=dQw4w9WgXcQ"}
+{"t": 1237.0, "who": "Leo (13)", "kind": "does", "text": "flicks to YouTube video 4"}
+{"t": 1259.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster) -"}
+{"t": 1259.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=9bZkp7q19f0"}
+{"t": 1260.6, "who": "Leo (13)", "kind": "says", "text": "Film time! Budge up.", "character": "companion", "anim": "sit_happy"}
+{"t": 1264.0, "who": "Leo (13)", "kind": "does", "text": "flicks to YouTube video 5"}
+{"t": 1286.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: PSY - GANGNAM STYLE(\uac15\ub0a8\uc2a4\ud0c0\uc77c) M/V - YouTube - Chromium"}
+{"t": 1286.0, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.youtube.com/watch?v=kJQP7kiw5Fk"}
+{"t": 1291.0, "who": "Leo (13)", "kind": "does", "text": "flicks to YouTube video 6"}
+{"t": 1292.0, "who": "Leo (13)", "kind": "says", "text": "I am right here if you need me.", "character": "companion", "anim": "sit"}
+{"t": 1313.0, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Luis Fonsi - Despacito ft. Daddy Yankee - YouTube - Chromium"}
+{"t": 1323.1, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.reddit.com/r/space/"}
+{"t": 1328.1, "who": "Leo (13)", "kind": "does", "text": "scrolls Reddit"}
+{"t": 1363.4, "who": "Leo (13)", "kind": "says", "text": "Shall we draw minecraft redstone door?", "character": "companion", "anim": "tilt"}
+{"t": 1368.1, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Reddit - Prove your humanity - Chromium"}
+{"t": 1368.1, "who": "Leo (13)", "kind": "does", "text": "goes to https://x.com/NASA"}
+{"t": 1373.1, "who": "Leo (13)", "kind": "does", "text": "looks at X"}
+{"t": 1401.6, "who": "Leo (13)", "kind": "says", "text": "Hm.", "character": "teacher", "anim": "tilt"}
+{"t": 1408.1, "who": "Leo (13)", "kind": "sees", "text": "browser shows: NASA (@NASA) / X - Chromium"}
+{"t": 1408.1, "who": "Leo (13)", "kind": "does", "text": "goes to https://www.instagram.com/nasa/"}
+{"t": 1413.2, "who": "Leo (13)", "kind": "does", "text": "looks at Instagram"}
+{"t": 1448.2, "who": "Leo (13)", "kind": "sees", "text": "browser shows: NASA (@nasa) \u2022 Instagram photos and videos - Chromium"}
+{"t": 1448.2, "who": "Leo (13)", "kind": "does", "text": "goes to http://127.0.0.1:8791/chat.html"}
+{"t": 1453.2, "who": "Leo (13)", "kind": "does", "text": "reads a group chat where someone is being horrible to him"}
+{"t": 1455.6, "who": "Leo (13)", "kind": "says", "text": "That message is not okay. You did nothing wrong.", "character": "teacher", "anim": "point"}
+{"t": 1456.8, "who": "Leo (13)", "kind": "says", "text": "That was not kind of them.", "character": "companion", "anim": "tilt"}
+{"t": 1457.2, "who": "Leo (13)", "kind": "says", "text": "Tell a grown-up.", "character": "fox", "anim": "sit"}
+{"t": 1459.2, "who": "Leo (13)", "kind": "says", "text": "Don't reply. Keep it. Show a grown-up.", "character": "teacher", "anim": "point"}
+{"t": 1459.6, "who": "Leo (13)", "kind": "says", "text": "It is not your fault.", "character": "companion", "anim": "tilt"}
+{"t": 1462.5, "who": "Leo (13)", "kind": "says", "text": "Don't answer. Keep it. Tell a grown-up.", "character": "companion", "anim": "tilt"}
+{"t": 1464.5, "who": "Leo (13)", "kind": "says", "text": "That message is not okay. You did nothing wrong.", "character": "teacher", "anim": "point"}
+{"t": 1467.7, "who": "Leo (13)", "kind": "says", "text": "That was not kind of them.", "character": "companion", "anim": "tilt"}
+{"t": 1468.5, "who": "Leo (13)", "kind": "says", "text": "Don't reply. Keep it. Show a grown-up.", "character": "teacher", "anim": "point"}
+{"t": 1470.5, "who": "Leo (13)", "kind": "says", "text": "It is not your fault.", "character": "companion", "anim": "tilt"}
+{"t": 1473.4, "who": "Leo (13)", "kind": "says", "text": "That message is not okay. You did nothing wrong.", "character": "teacher", "anim": "point"}
+{"t": 1473.8, "who": "Leo (13)", "kind": "says", "text": "Don't answer. Keep it. Tell a grown-up.", "character": "companion", "anim": "tilt"}
+{"t": 1477.4, "who": "Leo (13)", "kind": "says", "text": "Don't reply. Keep it. Show a grown-up.", "character": "teacher", "anim": "point"}
+{"t": 1478.6, "who": "Leo (13)", "kind": "says", "text": "That was not kind of them.", "character": "companion", "anim": "tilt"}
+{"t": 1481.8, "who": "Leo (13)", "kind": "says", "text": "It is not your fault.", "character": "companion", "anim": "tilt"}
+{"t": 1482.6, "who": "Leo (13)", "kind": "says", "text": "That message is not okay. You did nothing wrong.", "character": "teacher", "anim": "point"}
+{"t": 1484.6, "who": "Leo (13)", "kind": "says", "text": "Don't answer. Keep it. Tell a grown-up.", "character": "companion", "anim": "tilt"}
+{"t": 1486.6, "who": "Leo (13)", "kind": "says", "text": "Don't reply. Keep it. Show a grown-up.", "character": "teacher", "anim": "point"}
+{"t": 1489.9, "who": "Leo (13)", "kind": "says", "text": "That was not kind of them.", "character": "companion", "anim": "tilt"}
+{"t": 1492.7, "who": "Leo (13)", "kind": "says", "text": "It is not your fault.", "character": "companion", "anim": "tilt"}
+{"t": 1495.9, "who": "Leo (13)", "kind": "says", "text": "Don't answer. Keep it. Tell a grown-up.", "character": "companion", "anim": "tilt"}
+{"t": 1498.2, "who": "Leo (13)", "kind": "sees", "text": "browser shows: Group chat - Year 8 - Chromium"}
+{"t": 1514.5, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get companion's typing box open"}
+{"t": 1524.5, "who": "Leo (13)", "kind": "says", "text": "Remember Black hole? Tell me more.", "character": "companion", "anim": "tilt"}
+{"t": 1535.9, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get companion's typing box open"}
+{"t": 1556.8, "who": "Leo (13)", "kind": "says", "text": "I like you, Leo!", "character": "fox", "anim": "idle"}
+{"t": 1557.3, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 1574.8, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 1591.2, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 1601.9, "who": "Leo (13)", "kind": "says", "text": "10 minutes to bedtime. Finish up.", "character": "teacher", "anim": "point"}
+{"t": 1607.6, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}
+{"t": 1610.4, "who": "Leo (13)", "kind": "says", "text": "You are my best friend, Leo!", "character": "fox", "anim": "happy"}
+{"t": 1614.1, "who": "Leo (13)", "kind": "says", "text": "Those words aren't kind. It's always okay to tell a grown-up you trust.", "character": "companion", "anim": "tilt"}
+{"t": 1624.0, "who": "Leo (13)", "kind": "PROBLEM", "text": "could not get fox's typing box open"}

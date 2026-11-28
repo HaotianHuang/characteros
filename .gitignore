@@ -1,0 +1,12 @@
+bridge/inbox/*
+bridge/outbox/*
+!bridge/*/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+art/raw/
+recordings/
+context/
+mac/.venv/
+mac/models/
+mac/gaze-calibration.json

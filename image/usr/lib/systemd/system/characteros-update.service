@@ -1,0 +1,11 @@
+[Unit]
+Description=Fetch a newer CharacterOS for the next start
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=/etc/characteros/update-from
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/characteros-update
+Nice=15
+IOSchedulingClass=idle
