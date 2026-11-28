@@ -46,7 +46,8 @@ class TheMacSide(unittest.TestCase):
         errors = [math.dist(fit.at(looking_at(x, y)), (x, y)) for x, y in ((400, 300), (900, 200), (640, 600), (200, 650))]
         self.assertLess(max(errors), 40, errors)      # (desktop points: well inside a post)
         again = mac.Fit.load(self._saved(fit))
-        self.assertEqual(again.at(looking_at(400, 300)), fit.at(looking_at(400, 300)))
+        for a, b in zip(again.at(looking_at(400, 300)), fit.at(looking_at(400, 300))):
+            self.assertAlmostEqual(a, b, places=6)   # (the same point, to the last digit or so: numpy versions round differently)
 
     def _saved(self, fit):
         import tempfile
