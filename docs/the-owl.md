@@ -82,8 +82,9 @@ side, and quiet most of the time.
   is asked of the model while you are away from the keyboard (the night shift, below, runs
   only on your yes as you turn off).
 - **Its brain needs a key.** Settings (the sliders on the dock), then "AI key": a terminal
-  asks for your Anthropic key without showing it and keeps it in a file only your account
-  can read. Without one the Owl says so in its own words, and everything that does not need
+  asks for your TypeSafe key, then which AI should give the characters their words (Claude,
+  OpenAI, Gemini, OpenRouter, Ollama on your own computer, or another OpenAI-compatible service),
+  without showing the keys, and keeps them in a file only your account can read. Without one the Owl says so in its own words, and everything that does not need
   the model (the library, the notebook, margin notes, the desk, quiet) still works.
 - **The Fox** wanders, naps, climbs onto windows that have room on top, likes being patted
   and thrown, and now and then says a word or two. Its hands are for jobs you ask of it

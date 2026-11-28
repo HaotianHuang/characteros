@@ -21,7 +21,8 @@ from . import cowriting, jev as jevs, questions as asked_of_jev
 from .eyes import Eyes
 from .pilot import TEMPERS
 from .blocks import SudoBlocker
-from .brain import DEFAULT_MODEL, Brain, Scripted
+from .brain import DEFAULT_MODEL, Scripted, new_brain
+from .brain import configured as brain_configured
 from .homework import HOMEWORK_SITES, Homework
 from .interests import Interests, default_path as default_interests, topic_of
 from .hands import Hands
@@ -569,7 +570,7 @@ def run(args, packs, home, journal, granted, memories, overrides, house=None):
             pack, backend, SocketStage(who=pack.id), journal, granted=mine, settings=settings,
             browser=link if "browser.tabs.read" in mine else None,
             blocker=blocker if "network.block" in mine else None,
-            brain=Brain(model=settings.get("brain_model", DEFAULT_MODEL), for_child=home.kid)
+            brain=new_brain(model=settings.get("brain_model", DEFAULT_MODEL), for_child=home.kid)
             if "cloud.model" in mine else None,
             may_learn=home.may_learn, hour=lambda: wall_clock() // 60,
             memory=memories[pack.id], home_x=HOME_X + HOME_SPACING * index,
@@ -2400,7 +2401,7 @@ def panel_state(home, args, journal, usage):
             "web": home.web, "place": clock.place(home.timezone), "clock": "%02d:%02d" % divmod(wall_clock(), 60),
             "sound": home.sound, "read_aloud": home.read_aloud, "cloud_for_kids": home.cloud_for_kids,
             "pin_set": bool(home.pin_hash), "cast": members, "report": report,
-            "ai": bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")),
+            "ai": brain_configured(),
             "homework": HOMEWORK_NOW[0] and HOMEWORK_NOW[0][0], "homework_start": home.homework_start,
             "homework_minutes": home.homework_minutes, "watch_social": home.watch_social,
             "site_minutes": dict(home.site_minutes), "children": [name for _, name in children.children()]}

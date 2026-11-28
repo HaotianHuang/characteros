@@ -48,7 +48,7 @@ class Desktop:
         if key and secrets.exists():   # (key=False: a test that must not reach the AI service at all)
             for line in secrets.read_text().splitlines():
                 name, sep, value = line.partition("=")
-                if sep and name.startswith(("ANTHROPIC_", "TYPESAFE_")):
+                if sep and name.startswith(("ANTHROPIC_", "TYPESAFE_", "CHARACTEROS_BRAIN", "CHARACTEROS_FAST_MODEL")):
                     self.env[name] = value
         self.env.pop("WAYLAND_DISPLAY", None)
         self.env.pop("DISPLAY", None)

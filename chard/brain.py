@@ -2,6 +2,11 @@
 
 Reflex rules never wait on this. If there are no credentials, no network, or the
 model is slow, `line` returns None and the character simply says nothing extra.
+
+Which AI says the words is the person's choice (new_brain, below): Anthropic's Claude, or any
+service that speaks the OpenAI chat API (OpenAI, Google's Gemini, OpenRouter, Ollama on their
+own computer, ...), through chard/openai_compat.py. The Fox's quick judgments of what is in
+front of it are TypeSafe's Jev (chard/jev.py), whichever answers here.
 """
 from __future__ import annotations
 
@@ -395,6 +400,64 @@ class Brain:
                 spoken.append(row)
         said = re.sub(r"\*[^*\n]{1,60}\*", "", " ".join(spoken))   # what it does is shown, not said
         return (" ".join(said.split()) or None), notes
+
+
+# Where each choice of AI is, and the key it is usually kept under. "other" is any service that
+# speaks the OpenAI chat API, at the address given (CHARACTEROS_BRAIN_URL).
+PROVIDERS = {
+    "anthropic": {"name": "Anthropic (Claude)", "key_var": "ANTHROPIC_API_KEY"},
+    "openai": {"name": "OpenAI", "url": "https://api.openai.com/v1", "key_var": "OPENAI_API_KEY",
+               "tokens": "max_completion_tokens"},
+    "gemini": {"name": "Google (Gemini)", "url": "https://generativelanguage.googleapis.com/v1beta/openai",
+               "key_var": "GEMINI_API_KEY"},
+    "openrouter": {"name": "OpenRouter (hundreds of models)", "url": "https://openrouter.ai/api/v1", "key_var": "OPENROUTER_API_KEY"},
+    "ollama": {"name": "Ollama on this or your own computer (free, nothing leaves it)",
+               "url": "http://host.lima.internal:11434/v1", "key_var": "", "no_key": True},
+    "other": {"name": "Another service that speaks the OpenAI API", "url": "", "key_var": ""},
+}
+
+
+def provider() -> str:
+    """Which AI says the characters' words: CHARACTEROS_BRAIN, or Anthropic's when it is not set."""
+    chosen = os.environ.get("CHARACTEROS_BRAIN", "").strip().lower()
+    return chosen if chosen in PROVIDERS else "anthropic"
+
+
+def configured() -> bool:
+    """Whether a brain has what it needs to be asked (for the settings card): not whether it answers."""
+    p = provider()
+    if p == "anthropic":
+        return bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))
+    preset = PROVIDERS[p]
+    key = os.environ.get("CHARACTEROS_BRAIN_KEY") or os.environ.get(preset["key_var"] or "-", "")
+    url = os.environ.get("CHARACTEROS_BRAIN_URL") or preset.get("url")
+    return bool(os.environ.get("CHARACTEROS_BRAIN_MODEL") and url and (key or preset.get("no_key") or p == "other"))
+
+
+def new_brain(model: str = None, for_child: bool = False, timeout: float = 8.0):
+    """The Brain for the AI they chose. For Anthropic, `model` (a pack's brain_model) or Claude;
+    for any other, the models they picked (CHARACTEROS_BRAIN_MODEL, and CHARACTEROS_FAST_MODEL for
+    the quick first word, or none). A choice that is missing something gives a Brain that is off,
+    with the reason, and the characters carry on without words."""
+    p = provider()
+    if p == "anthropic":
+        return Brain(model=os.environ.get("CHARACTEROS_BRAIN_MODEL", "").strip() or model or DEFAULT_MODEL,
+                     for_child=for_child, timeout=timeout)
+    from chard.openai_compat import OpenAICompat
+    preset = PROVIDERS[p]
+    url = os.environ.get("CHARACTEROS_BRAIN_URL") or preset.get("url", "")
+    key = os.environ.get("CHARACTEROS_BRAIN_KEY") or os.environ.get(preset["key_var"] or "-", "")
+    main = os.environ.get("CHARACTEROS_BRAIN_MODEL", "").strip()
+    fast = os.environ.get("CHARACTEROS_FAST_MODEL", "").strip()
+    client = OpenAICompat(url, key, timeout=max(timeout, 30.0), tokens_field=preset.get("tokens", "max_tokens"))
+    brain = Brain(model=main, client=client, for_child=for_child, timeout=timeout,
+                  fast_model="" if fast in ("", "0", "off", "no") else fast)
+    missing = ("no model chosen" if not main else "no address for the service" if not url else
+               "no key" if not (key or preset.get("no_key") or p == "other") else "")
+    if missing:
+        brain._off(f"{preset['name']}: {missing} (python3 -m chard.connect)")
+        brain._client = None
+    return brain
 
 
 class Scripted:

@@ -21,8 +21,8 @@ what its body could, and it acts on the computer only as far as you allow.
 ## Try it
 
 You need a Mac (Apple silicon or Intel, macOS 13 or later) with [Homebrew](https://brew.sh),
-about 15 GB of free disk and 6 GB of free memory. You also need an
-[Anthropic API key](https://console.anthropic.com/settings/keys) if you want the Fox to talk.
+about 15 GB of free disk and 6 GB of free memory. For the Fox's mind you'll want a
+[TypeSafe](https://console.typesafe.ai) key, plus any AI you like for its words (see [Its mind](#its-mind)).
 
 ```bash
 brew install lima
@@ -36,14 +36,17 @@ git clone https://github.com/HaotianHuang/characteros.git && cd characteros
 ./vm/up.sh
 ```
 
-This creates a Fedora VM called `characteros` and installs the desktop. On an M1 Max it took about a minute and a half, plus downloading Fedora (about 600 MB) the
-first time.
+This creates a Fedora VM called `characteros` and installs the desktop. On an M1 Max it took about a minute and a half,
+plus downloading Fedora (about 600 MB) the first time.
 
 ```bash
 ./vm/set-key.sh
 ```
 
-Paste your Anthropic key at the hidden prompt. It is stored only inside the VM.
+It asks for your TypeSafe key first, then which AI should give the Fox its words: Claude, OpenAI,
+Gemini, OpenRouter, Ollama running free on your Mac, or any other OpenAI-compatible service. It
+lists that service's models for you to pick from and tries one question. Keys are typed where they
+don't show and are stored only inside the VM. Press Enter to skip any step.
 
 ```bash
 limactl shell characteros python3 vm/live.py
@@ -65,21 +68,37 @@ Live mode is a demo: everything happens in seconds instead of minutes. Add `--ev
 command for the characters' real pace. Press Ctrl+C in the terminal to stop. `limactl stop characteros`
 shuts the VM down, and `limactl delete characteros` removes it entirely.
 
-### Without a key, or with two
+### Its mind
 
-- **No key:** the Fox still lives on the screen. It wanders, naps, reacts to your windows and
-  follows your pointer, and says its few built-in lines ("What's your name?"). It can't answer
+The Fox thinks in two speeds, and you choose who supplies each.
+
+- **First: [TypeSafe](https://console.typesafe.ai)'s Jev** (`./vm/set-key.sh typesafe`). It gives
+  quick, typed judgments of the page in front of the Fox (what you're doing there, whether it's
+  private, its tone, whether it's one of your interests) in about a fifth of a second. That lets its body react to what you
+  open before you've asked anything.
+- **Then any AI you like for its words** (`./vm/set-key.sh`, or name one: `./vm/set-key.sh gemini`).
+  It answers you, researches in a browser of its own, and writes alongside you. Choose from:
+
+  | Choice | What you need |
+  |---|---|
+  | `anthropic`: Claude | A key from console.anthropic.com. Prompt caching makes a question cost from under a cent to about five cents ([measured](PRIVACY.md#cost)) |
+  | `openai` | A key from platform.openai.com |
+  | `gemini`: Google | A key from aistudio.google.com |
+  | `openrouter` | One key for hundreds of models from many labs |
+  | `ollama` | Nothing: [Ollama](https://ollama.com) on your Mac. Free, and nothing leaves your computer. The VM reaches it at `host.lima.internal` |
+  | `other` | The address of any service that speaks the OpenAI chat API (LM Studio, vLLM, Groq, Together, ...) |
+
+  You pick two models: a capable one for its words, and an optional small, fast one for its first
+  word while the other thinks. A model that can see pictures lets it look at the screen.
+
+- **With neither,** the Fox still lives on the screen. It wanders, naps, reacts to your windows,
+  follows your pointer and says its few built-in lines ("What's your name?"), but it can't answer
   questions.
-- **Anthropic key:** it talks, answers, researches in a browser of its own, and writes alongside you.
-  A question costs from under a cent to about five cents. An hour of steady asking comes to a few tens of cents (see [PRIVACY.md](PRIVACY.md#cost)).
-- **Optional [TypeSafe](https://console.typesafe.ai) key** (`./vm/set-key.sh typesafe`): fast
-  judgments of each page (about a fifth of a second), so the Fox reacts to what you open before you
-  ask it anything.
 
 ## What leaves your computer
 
-Short version: what you ask, and what is needed to answer it, goes to Anthropic. Page judgments go to
-TypeSafe if you set that key. Pages that look private (mail, banks, messages, sign-ins) are never
+Short version: page judgments go to TypeSafe if you set that key. What you ask, and what is needed
+to answer it, goes to the AI you chose for its words, or to no one, if that's Ollama on your Mac. Pages that look private (mail, banks, messages, sign-ins) are never
 sent or kept. Everything the Fox remembers is in files inside the VM, and you can read and wipe it
 from Settings → Memory. [PRIVACY.md](PRIVACY.md) lists every host the software contacts and why,
 checked against a capture of an hour of use. That includes the browser's own calls to Google.
@@ -109,8 +128,8 @@ All the docs: [docs/](docs/README.md).
   channel yet.
 - Children's mode has been tried by simulated families, never by real ones. It is not a
   parental-control or safety product.
-- The Fox's models are Claude (Anthropic) and, optionally, Jev (TypeSafe). Other providers are not
-  supported yet.
+- The Fox has been used most with Claude for its words, and its prompts were tuned there. Other
+  models work (Gemini was tried end to end), but small local models may answer less well.
 
 ## Contributing, security, licence
 

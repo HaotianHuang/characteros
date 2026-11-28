@@ -35,8 +35,9 @@ window a character moved, and `python3 -m chard report` sums up the day for a gr
 **Memory.** Each character keeps what it did and when, plus short notes on what you like,
 in a database on the machine: `python3 -m chard --pack characters/teacher memory show|forget`.
 
-**The brain.** Lines beyond the written ones come from a cloud model (`brain_model` in a
-pack's settings), using Anthropic credentials saved with `./vm/set-key.sh`. Whatever is sent
+**The brain.** Lines beyond the written ones come from the AI the person chose with
+`./vm/set-key.sh` (Claude, where `brain_model` in a pack's settings picks the model, or any
+OpenAI-compatible service and the models they picked there). Whatever is sent
 (page text, a cropped screenshot, notes) is written to the journal first, and screenshots
 are kept beside it. Without credentials the characters use their written lines. Nothing is
 asked of the model while you are away from the computer: an empty room gets no remarks. Each

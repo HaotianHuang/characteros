@@ -12,11 +12,12 @@ If you find traffic that isn't listed here, that's a bug: please report it priva
 - **No AI sees anything without a key.** With no API keys set, no model receives anything. The
   only traffic is what you browse yourself, plus public fetches made with no cookies (read-ahead of
   articles, PDFs), which are listed below.
-- **Anthropic (Claude)** receives what you ask the Fox, plus what it needs to answer. That can
-  include the page in front of you, a passage you selected, notes from its notebook and library,
-  its model of you, and sometimes a screenshot.
 - **TypeSafe (Jev)**, if you set that key, receives each new page you open (title, address, the
   words on the screen, sometimes a screenshot) so the Fox can react to it within a fifth of a second.
+- **The AI you chose for its words** (Claude, OpenAI, Gemini, OpenRouter, another service, or
+  Ollama on your own computer) receives what you ask the Fox, plus what it needs to answer. That
+  can include the page in front of you, a passage you selected, notes from its notebook and
+  library, its model of you, and sometimes a screenshot. With Ollama, none of it leaves your computer.
 - **Private pages are never sent or kept.** Mail, banks, messages, sign-ins and pages that look like
   them are excluded by their address (`chard/runtime.is_private`) before anything else happens. If Jev
   judges a page private, it isn't kept either.
@@ -27,8 +28,8 @@ If you find traffic that isn't listed here, that's a bug: please report it priva
 
 | Where | When | What is sent | Code |
 |---|---|---|---|
-| `api.anthropic.com` | When you ask something; when the Fox decides to say something; once a night (the digestion) | The instruction, what the Fox can see and remember that bears on it, sometimes a screenshot. Every request is written to the journal first | `chard/brain.py`, `chard/digest.py` |
 | `api.typesafe.ai` | Each new page or tab, and some of what you say to the Fox (to route it). Only with a TypeSafe key | The page's title, address and visible words, sometimes a screenshot. Never a private page | `chard/jev.py`, `chard/eyes.py` |
+| The AI you chose for words: `api.anthropic.com`, `api.openai.com`, `generativelanguage.googleapis.com`, `openrouter.ai`, the address you gave, or Ollama on your Mac (`host.lima.internal`) | When you ask something; when the Fox decides to say something; once a night (the digestion) | The instruction, what the Fox can see and remember that bears on it, sometimes a screenshot. Every request is written to the journal first | `chard/brain.py`, `chard/openai_compat.py`, `chard/digest.py` |
 | Search engines (`search.brave.com`, `bing.com`, `html.duckduckgo.com`) | When you ask the Fox to research something | The search words, from the Fox's own browser, with its own profile and none of your cookies | `chard/den.py` |
 | `commons.wikimedia.org` | When you ask for a picture in your document | The search words | `chard/den.py`, `chard/pictures.py` |
 | The article's own site | Read-ahead: a post you dwelt on links to an article | A plain fetch of that public page, with no cookies. At most a few an hour, never a private host | `chard/ahead.py` |
@@ -78,7 +79,10 @@ On a child's account there is no browser sense, no rewind and no nightly digesti
 
 ## Cost
 
-Using your Anthropic key costs money. Measured on 28 November 2026 with `vm/try-brain.py`
+TypeSafe and whichever AI you chose for words bill you directly, and Ollama on your own computer is
+free. The figures below are for Claude, the one measured. Other services price differently, and
+they cache the Fox's long standing instructions on their own terms (some automatically, some not
+at all), whereas with Claude the Fox asks for that caching explicitly. Measured on 28 November 2026 with `vm/try-brain.py`
 (Claude Opus 5.5 at $4 per million input tokens, $20 per million output, $0.20 per million cache reads):
 
 | | Tokens | Cost |
@@ -92,8 +96,8 @@ top of that come the Fox's own occasional remarks and, once a night, the digesti
 which sends the day's shorter export. The digestion's cost grows with how much you read, and it
 hasn't been measured yet. TypeSafe bills separately for page judgments: see its pricing.
 
-To see your spending, check the usage page of your Anthropic account. To stop all spending,
-remove the key from `~/.config/characteros/env` in the VM.
+To see your spending, check your account's usage page with that service. To stop all spending,
+remove the keys from `~/.config/characteros/env` in the VM.
 
 ## How this was checked
 
