@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CharacterOS — Watch Trailer &amp; Feature Clips</title>
+<style>
+  :root {
+    --bg: #0e1118;
+    --card: #161b26;
+    --border: #262f42;
+    --accent: #ee7c34;
+    --fg: #f5f4f0;
+    --muted: #9aa4b8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at 50% 0%, #1a2235 0%, var(--bg) 55%);
+    color: var(--fg);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  header {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 36px 24px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand { font-size: 28px; font-weight: 800; letter-spacing: -.03em; margin: 0; }
+  .brand span { color: var(--accent); }
+  .tagline { color: var(--muted); font-size: 15px; margin: 4px 0 0; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--fg);
+    border: 1px solid var(--border);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: border-color .15s, background .15s;
+  }
+  .btn:hover { border-color: var(--accent); background: #1c2333; }
+  main { max-width: 1120px; margin: 0 auto; padding: 8px 24px 72px; }
+  .hero {
+    background: var(--card);
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+    margin-bottom: 42px;
+  }
+  .hero:target, .clip:target {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(238, 124, 52, .25), 0 20px 50px rgba(0, 0, 0, .45);
+  }
+  .kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: -.02em; }
+  .desc { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+  video {
+    width: 100%;
+    border-radius: 12px;
+    background: #000;
+    display: block;
+    aspect-ratio: 16 / 9;
+  }
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 0 0 18px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .sec-head h2 { font-size: 24px; margin: 0; }
+  .sec-head span { color: var(--muted); font-size: 14px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+    gap: 22px;
+  }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  .clip {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .clip-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .clip h3 { margin: 0; font-size: 17px; letter-spacing: -.01em; }
+  .dur {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    background: rgba(238, 124, 52, .12);
+    border: 1px solid rgba(238, 124, 52, .35);
+    padding: 2px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .clip p { margin: 0; font-size: 14px; color: var(--muted); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 12px 24px 48px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 class="brand">Character<span>OS</span></h1>
+    <p class="tagline">Your workflow's memory. Any LLM's brain. · Native 1080p @ 60 fps captures</p>
+  </div>
+  <a class="btn" href="https://github.com/HaotianHuang/characteros">← Back to GitHub Repo</a>
+</header>
+
+<main>
+  <section class="hero" id="trailer">
+    <div class="kicker"><span class="dot"></span> 60-Second Launch Trailer · 1080p @ 60 fps</div>
+    <h2>One workflow → local inspectable context → port to any LLM</h2>
+    <p class="desc">Follows a single morning across browser, Write, local memory, 1-click Markdown export (ChatGPT / Gemini / Claude / Local Llama), and live MCP in Claude Code.</p>
+    <video controls playsinline preload="metadata" poster="image/trailer-poster.png">
+      <source src="media/characteros-trailer.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <div class="sec-head">
+    <h2>More cool things you can do</h2>
+    <span>All captured live from the real CharacterOS desktop · Click any video to play with sound</span>
+  </div>
+
+  <div class="grid">
+    <article class="clip" id="clip-1">
+      <div class="clip-top">
+        <h3>1. Burn to Forget (Zero Trace)</h3>
+        <span class="dur">5.0s · 60 fps</span>
+      </div>
+      <p>Click the fireplace in the corner: the page flies straight into the fire, wiping it from Library, Margins, and Browser History.</p>
+      <video controls playsinline preload="metadata" loop>
+        <source src="media/clips/01_burn_to_forget.mp4" type="video/mp4">
+      </video>
+    </article>
+
+    <article class="clip" id="clip-2">
+      <div class="clip-top">
+        <h3>2. Fox Pencils Margin Notes</h3>
+        <span class="dur">4.0s · 60 fps</span>
+      </div>
+      <p>Ask where a chapter turns and the Fox pencils a margin note card and paw print beside your prose—never overwriting your words.</p>
+      <video controls playsinline preload="metadata" loop>
+        <source src="media/clips/02_margin_notes.mp4" type="video/mp4">
+      </video>
+    </article>
+
+    <article class="clip" id="clip-3">
+      <div class="clip-top">
+        <h3>3. 1-Click Undo (Copy-on-Write)</h3>
+        <span class="dur">9.7s · 60 fps</span>
+      </div>
+      <p>Every edit pops a diff card ("I changed essay.md") backed by btrfs copy-on-write clones—instant Put back &amp; Undo on disk.</p>
+      <video controls playsinline preload="metadata" loop>
+        <source src="media/clips/03_undo_the_world.mp4" type="video/mp4">
+      </video>
+    </article>
+
+    <article class="clip" id="clip-4">
+      <div class="clip-top">
+        <h3>4. Fox's Own Research Browser</h3>
+        <span class="dur">9.2s · 60 fps</span>
+      </div>
+      <p>The Fox puts on goggles, opens its own glowing orange browser beside your work, reads &amp; annotates pages—never stealing keyboard focus.</p>
+      <video controls playsinline preload="metadata" loop>
+        <source src="media/clips/04_fox_own_browser.mp4" type="video/mp4">
+      </video>
+    </article>
+
+    <article class="clip" id="clip-5">
+      <div class="clip-top">
+        <h3>5. Two Cursors, Two Keyboards</h3>
+        <span class="dur">6.6s · 60 fps</span>
+      </div>
+      <p>Multi-seat Wayland: your black cursor and the Fox's orange cursor type into separate windows at the exact same millisecond.</p>
+      <video controls playsinline preload="metadata" loop>
+        <source src="media/clips/05_two_cursors.mp4" type="video/mp4">
+      </video>
+    </article>
+
+    <article class="clip" id="clip-6">
+      <div class="clip-top">
+        <h3>6. Physical Body (Ride &amp; Yank)</h3>
+        <span class="dur">6.2s · 60 fps</span>
+      </div>
+      <p>Drag gently and the Fox rides along on top of the window; yank the window out from under its paws and it tumbles off and huffs.</p>
+      <video controls playsinline preload="metadata" loop>
+        <source src="media/clips/06_window_physics.mp4" type="video/mp4">
+      </video>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <a href="https://github.com/HaotianHuang/characteros">CharacterOS on GitHub</a> · MIT Licence
+</footer>
+<script>
+// Pause other videos when one starts playing
+document.querySelectorAll("video").forEach((v) => {
+  v.addEventListener("play", () => {
+    document.querySelectorAll("video").forEach((o) => { if (o !== v) o.pause(); });
+  });
+});
+</script>
+</body>
+</html>
