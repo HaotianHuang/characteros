@@ -18,6 +18,12 @@ what its body could, and it acts on the computer only as far as you allow.
 > **v0.1 is a research preview.** It runs as a Linux desktop inside a virtual machine on your Mac.
 > Your Mac itself is not touched. Expect rough edges.
 
+## Watch the 60s trailer
+
+[![Watch the CharacterOS 60-second trailer](image/trailer-poster.png)](https://github.com/HaotianHuang/characteros/releases/download/v0.1-trailer/characteros-trailer.mp4)
+
+Direct file: [media/characteros-trailer.mp4](media/characteros-trailer.mp4) (60s, 1080p @ 60 fps, built deterministically from live VM sessions via `trailer/`).
+
 ## Try it
 
 You need a Mac (Apple silicon or Intel, macOS 13 or later) with [Homebrew](https://brew.sh),

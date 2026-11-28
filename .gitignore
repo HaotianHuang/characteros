@@ -10,3 +10,8 @@ context/
 mac/.venv/
 mac/models/
 mac/gaze-calibration.json
+trailer/raw/
+trailer/raw_v2/
+trailer/out/
+trailer/cards/
+trailer/cards_v2/
